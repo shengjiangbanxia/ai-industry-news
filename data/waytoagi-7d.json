@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:10:12.784061Z",
+  "generated_at": "2026-12-03T22:04:21.351989Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
@@ -10,13 +10,13 @@
     {
       "date": "2026-12-02",
       "title": "过去做不起的业务，现在可能做得起了：语音AI正在改变企业的经营成本结构【AIE观察06】",
-      "summary": "过去做不起的业务，现在可能做得起了：语音AI正在改变企业的经营成本结构【AIE观察06】",
+      "summary": "过去几十年，企业与客户之间最直接、最自然的沟通方式，一直是语言。但语言交互也是企业经营中最昂贵的环节之一。这次 AIE Shanghai 2026 上，来自新加坡国立大学、Daily.co 和 Cookiy Labs 的一线团队，分享了他们在语音识别、实时交互、自动化评测和商业应用中踩过的坑。这些经验值得每一个正在考虑引入语音 AI 的企业认真研究。",
       "url": "https://waytoagi.feishu.cn/wiki/DIXuwvzPyi2GOHkHJX0c2eYLnjb?from=from_copylink"
     },
     {
       "date": "2026-12-02",
       "title": "实测Midjourney Niji V8，依旧插画审美天花板。",
-      "summary": "实测Midjourney Niji V8，依旧插画审美天花板。",
+      "summary": "Midjourney 终于上线了 Niji V8 模型，阿真实测对比了前两代在人物动态、光影和画面细节上的进步，也指出文字气泡和角色配饰一致性仍有短板。文中附有多种画风的中英提示词、参数和参考图用法，可以边看效果边复现：用它探索风格、生成初稿，再人工核对细节，比单看“审美天花板”的评价更有参考价值。",
       "url": "https://waytoagi.feishu.cn/wiki/AxPkw1pSQiKUOWknirWcS29Zn9g?from=from_copylink"
     },
     {
@@ -28,34 +28,34 @@
     {
       "date": "2026-12-02",
       "title": "企业该怎么选大模型？为什么花了更多的钱，AI的效果却未必更好？【AIE观察05】",
-      "summary": "企业该怎么选大模型？为什么花了更多的钱，AI的效果却未必更好？【AIE观察05】",
+      "summary": "都说贵有贵的道理，选大模型时最省事、也最昂贵的偷懒方式，就是拉出公开排行榜。模型选了榜单第一，为什么账单更贵、响应更慢，业务效果却没变好？大雨结合 AIE 大会案例，拆解了下企业选型的常见误区。",
       "url": "https://waytoagi.feishu.cn/wiki/B3CGwInsli2x8nkDdIUchMwMnEd?from=from_copylink"
     },
     {
       "date": "2026-12-02",
       "title": "Newmax，找料，不止找料~",
-      "summary": "Newmax，找料，不止找料~",
+      "summary": "每天想选题、查竞品，时间却花在各个平台来回翻资料上。元子分享了自己使用 Newmax 的经历：通过连接器获取小红书、抖音、X 等平台的内容，再交给模型整理，辅助选题、产品推广、竞品分析和账号起步。看看效果如何！",
       "url": "https://waytoagi.feishu.cn/wiki/BG7awSmygiMzNvkte3Fc9ngqnlf?from=from_copylink"
     },
     {
       "date": "2026-12-02",
       "title": "Codex和Gemini狂刷重置，以及老金的经验碎碎念",
-      "summary": "Codex和Gemini狂刷重置，以及老金的经验碎碎念",
+      "summary": "模型越订越多，项目却未必做得更省心。老金从 Codex、Gemini 的额度动态聊起，分享了自己开发产品的分工。哪些检查该留、哪些复杂度没必要加，这份真实项目经验能帮你把时间花在真正影响交付的地方。",
       "url": "https://waytoagi.feishu.cn/wiki/Ryb3wlsIniKzBTkJaR0cGL6XnTh?from=from_copylink"
     }
   ],
-  "count_7d": 39,
+  "count_7d": 32,
   "updates_7d": [
     {
       "date": "2026-12-02",
       "title": "过去做不起的业务，现在可能做得起了：语音AI正在改变企业的经营成本结构【AIE观察06】",
-      "summary": "过去做不起的业务，现在可能做得起了：语音AI正在改变企业的经营成本结构【AIE观察06】",
+      "summary": "过去几十年，企业与客户之间最直接、最自然的沟通方式，一直是语言。但语言交互也是企业经营中最昂贵的环节之一。这次 AIE Shanghai 2026 上，来自新加坡国立大学、Daily.co 和 Cookiy Labs 的一线团队，分享了他们在语音识别、实时交互、自动化评测和商业应用中踩过的坑。这些经验值得每一个正在考虑引入语音 AI 的企业认真研究。",
       "url": "https://waytoagi.feishu.cn/wiki/DIXuwvzPyi2GOHkHJX0c2eYLnjb?from=from_copylink"
     },
     {
       "date": "2026-12-02",
       "title": "实测Midjourney Niji V8，依旧插画审美天花板。",
-      "summary": "实测Midjourney Niji V8，依旧插画审美天花板。",
+      "summary": "Midjourney 终于上线了 Niji V8 模型，阿真实测对比了前两代在人物动态、光影和画面细节上的进步，也指出文字气泡和角色配饰一致性仍有短板。文中附有多种画风的中英提示词、参数和参考图用法，可以边看效果边复现：用它探索风格、生成初稿，再人工核对细节，比单看“审美天花板”的评价更有参考价值。",
       "url": "https://waytoagi.feishu.cn/wiki/AxPkw1pSQiKUOWknirWcS29Zn9g?from=from_copylink"
     },
     {
@@ -67,19 +67,19 @@
     {
       "date": "2026-12-02",
       "title": "企业该怎么选大模型？为什么花了更多的钱，AI的效果却未必更好？【AIE观察05】",
-      "summary": "企业该怎么选大模型？为什么花了更多的钱，AI的效果却未必更好？【AIE观察05】",
+      "summary": "都说贵有贵的道理，选大模型时最省事、也最昂贵的偷懒方式，就是拉出公开排行榜。模型选了榜单第一，为什么账单更贵、响应更慢，业务效果却没变好？大雨结合 AIE 大会案例，拆解了下企业选型的常见误区。",
       "url": "https://waytoagi.feishu.cn/wiki/B3CGwInsli2x8nkDdIUchMwMnEd?from=from_copylink"
     },
     {
       "date": "2026-12-02",
       "title": "Newmax，找料，不止找料~",
-      "summary": "Newmax，找料，不止找料~",
+      "summary": "每天想选题、查竞品，时间却花在各个平台来回翻资料上。元子分享了自己使用 Newmax 的经历：通过连接器获取小红书、抖音、X 等平台的内容，再交给模型整理，辅助选题、产品推广、竞品分析和账号起步。看看效果如何！",
       "url": "https://waytoagi.feishu.cn/wiki/BG7awSmygiMzNvkte3Fc9ngqnlf?from=from_copylink"
     },
     {
       "date": "2026-12-02",
       "title": "Codex和Gemini狂刷重置，以及老金的经验碎碎念",
-      "summary": "Codex和Gemini狂刷重置，以及老金的经验碎碎念",
+      "summary": "模型越订越多，项目却未必做得更省心。老金从 Codex、Gemini 的额度动态聊起，分享了自己开发产品的分工。哪些检查该留、哪些复杂度没必要加，这份真实项目经验能帮你把时间花在真正影响交付的地方。",
       "url": "https://waytoagi.feishu.cn/wiki/Ryb3wlsIniKzBTkJaR0cGL6XnTh?from=from_copylink"
     },
     {
@@ -237,48 +237,6 @@
       "title": "AI 是如何操作电脑和浏览器的？",
       "summary": "同样让 AI 操作电脑，为什么有的会抢走鼠标，有的却能在后台安静干活？一同来了解下！",
       "url": "https://waytoagi.feishu.cn/wiki/XY1vwDQbciGC3Nkjb0dcFawznSe?from=from_copylink"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "在工程师的 Agent 空间蹭住一个月，我终于明白非研发和研发之前的那道墙",
-      "summary": "只是想让 AI 转告一个建议，它却直接开始改代码——工具很强，用着别扭，未必是你不会用。元子在工程师搭建的 Agent 空间里待了一个月，发现运营与研发在沟通、看数据和做决策时，有着不同的习惯，最后摸索出三个办法，一起来看看！",
-      "url": "https://waytoagi.feishu.cn/wiki/DnTqwzmCOipdZNkKTl3cNUtLn1g?from=from_copylink"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "后 AI 时代最重要的问题",
-      "summary": "如果 AI 能做完大多数工作，人还要靠什么证明自己的价值？冯骥从内容行业的变化谈起，提出一个值得警惕的判断：创作门槛降低，未必意味着普通人更容易谋生，流量、算力和收益仍可能向少数平台集中。",
-      "url": "https://waytoagi.feishu.cn/wiki/O027wbNOiiMebokqB86cIcHWnKc?from=from_copylink"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "人人都用得上的 AI 写作指南：怎么和 AI 做好分工，以及我的 7 步创作全流程（附 20+ 工具推荐）",
-      "summary": "AI 写稿越来越快，为什么写出来的东西却越来越像？作者分享了自己的 7 步创作流程，适合想提高写作效率、又不想丢掉个人表达的创作者仔细看看。",
-      "url": "https://waytoagi.feishu.cn/wiki/YTrrwuxYIiet4PkxH8tcc1ZXn9c?from=from_copylink"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "一条 6000 字的 Muse 提示词，为什么能逼真到这个程度？ 翻车全记录与保姆级 skill",
-      "summary": "照搬爆款视频提示词，眨眼、转头都对了，脸却变成另一个人？作者复盘了自己用 Muse 生成人像视频的翻车过程。做 AI 人像视频的朋友，可以参考他的改法，或许可以帮你分清爆款提示词里哪些值得学、哪些必须重写。",
-      "url": "https://waytoagi.feishu.cn/wiki/K0y1w8YALiP9O3kNzgQclfFPnZe?from=from_copylink"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "DeepSeek Harness 全套教程：从安装到团队协作、远程干活，必备插件怎么用",
-      "summary": "装好 DeepSeek Harness，面对一堆插件却不知道从哪开始？老金这篇图文教程从安装、连接模型和选择文件夹讲起，带你先跑通读资料、改稿、定时写周报，再按需求扩展 Excel 报价表、视频脚本与分镜、费用查看、长对话压缩，以及飞书派活和手机远程操作。",
-      "url": "https://waytoagi.feishu.cn/wiki/DJX0w6Q4BiXNWHkUCMMcHzMwnhe?from=from_copylink"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "AI 视频制作实践：用 Claude Code /Codex串联 6 个工具，搞定画面、镜头、拆音轨与后期全流程",
-      "summary": "看完这篇，希望可以帮你在 AI 视频制作过程中关于选工具、后期制作、画面配音、镜头语言这些方面产生一些新的思考。",
-      "url": "https://waytoagi.feishu.cn/wiki/SSJnwNCrEiwzTAklDQgceFgJnyh?from=from_copylink"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "AI Agent 新手学习路线：跟着 Anthropic 官方资料，从会用到读懂 Harness",
-      "summary": "收藏了一堆 Agent 教程，还是不知道从哪篇开始？作者把 Anthropic 的免费官方资料排成了三层学习路线：先学会交代任务和检查结果，再学工具与 Skill 的搭建，最后理解 Harness——让模型调用工具、记住进度、持续干活的配套系统。",
-      "url": "https://waytoagi.feishu.cn/wiki/MLQDwCfHRiYfLck9QpBcPn0anPg?from=from_copylink"
     }
   ],
   "warning": null,
