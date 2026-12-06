@@ -31041,5 +31041,18 @@
   "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes": "xAI Colossus 2 数据中心的管道在 20 分钟内向大气排放了 219 吨天然气",
   "summary_zh|Micron CEO admits that the company has largely exited mobile 3D NAND market and is now focused entirely on data center SSDs.": "美光首席执行官承认，该公司已基本退出移动 3D NAND 市场，现在完全专注于数据中心 SSD。",
   "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales": "美光科技 (Micron) 在 Crucial 零售额下降后退出智能手机移动 NAND 存储业务",
-  "summary_zh|Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.": "俄罗斯超频玩家 ilyakuz33 在 -8.5°C 的天气下将 Ryzen 5 5600 放置在阳台上的儿童泳池内，将 Ryzen 5 5600 提升至 5.3 GHz。"
+  "summary_zh|Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.": "俄罗斯超频玩家 ilyakuz33 在 -8.5°C 的天气下将 Ryzen 5 5600 放置在阳台上的儿童泳池内，将 Ryzen 5 5600 提升至 5.3 GHz。",
+  "summary_zh|Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.": "超过 300 家公司已将 Nvidia 芯片发送到俄罗斯，尽管其中大多数公司只出口过一次产品。",
+  "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions": "尽管受到制裁，至少 300 家公司仍将价值 1.08 亿美元的 Nvidia GPU 运往俄罗斯",
+  "summary_zh|OpenAI’s recent forecast for cash burn—$45 billion this year and $40 billion next year—means that the gap between the ChatGPT maker and rival Anthropic will continue to yawn for the foreseeable future. But the expected degree of difference varies widely, according to a review of analyst projections for the newly public Anthropic.... OpenAI’s recent forecast for cash burn—$45 billion this year and $40 billion next...": "OpenAI 最近对现金消耗的预测——今年 450 亿美元，明年 400 亿美元——意味着在可预见的未来，ChatGPT 制造商和竞争对手 Anthropic 之间的差距将继续拉大。但根据对新上市 Anthropic 的分析师预测的审查，预期的差异程度差异很大……OpenAI 最近对现金消耗的预测——今年 450 亿美元，明年 400 亿美元……",
+  "Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agree.": "Anthropic 会铸造现金还是烧毁它？华尔街不能同意。",
+  "summary_zh|It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.": "它是一款工程游戏、益智游戏、逻辑游戏、系统优化游戏和工厂模拟游戏，全部集于一身。",
+  "Steam game lets you build your own GPU from scratch": "Steam 游戏可让您从头开始构建自己的 GPU",
+  "summary_zh|An entire late-90s Pentium Pro-class PC has been built for users of Xilinx UltraScale+ FPGA boards.": "整个 90 年代末 Pentium Pro 级 PC 是为 Xilinx UltraScale+ FPGA 板的用户打造的。",
+  "Homemade Pentium Pro-class PC released for Xilinx FPGA users": "为 Xilinx FPGA 用户推出自制 Pentium Pro 级 PC",
+  "summary_zh|Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.": "Linux 上的开源 Nvidia GPU 驱动程序获得了专注于桌面和游戏使用的 Windows 分支。",
+  "summary_zh|It only needs a few seconds of audio to figure out what's on your screen.": "只需要几秒钟的音频就可以弄清楚屏幕上的内容。",
+  "Happy Hanukkah ALERT🚨: @vllm_project has improved the performance of DeepSeek V4.1 Flash on GB300 NVL72 by more than 1.7x in just six weeks on agentic long-context inference workloads! Great work by @Inferact, Juntian L…": "光明节快乐警报🚨：@vllm_project 在短短六周内将 GB300 NVL72 上的 DeepSeek V4.1 Flash 在代理长上下文推理工作负载上的性能提高了 1.7 倍以上！ @Inferact、Juntian L 的出色工作……",
+  "Google fixed Gemini 4 Neon's caching in Antigravity. In launch week, cache misses were about 80% of what Neon cost to run. Now they're about 40%. (1/4)🧵 https://t.co/OxZJyFbmk8": "Google 修复了 Gemini 4 Neon 在反重力中的缓存。在发布当周，缓存未命中约占 Neon 运行成本的 80%。现在他们大约是40%。 (1/4)🧵 https://t.co/OxZJyFbmk8",
+  "In 3Q26 Foundry revenue increased 36% y/y to $63B, but wafer shipments only increased 11%. Revenue per wafer was up significantly, the highest level seen since 2019. Price increases for the first time since the effects…": "26 年第三季度晶圆代工收入同比增长 36% 至 $63B，但晶圆出货量仅增长 11%。每片晶圆的收入大幅增长，达到 2019 年以来的最高水平。自影响以来价格首次上涨……"
 }
