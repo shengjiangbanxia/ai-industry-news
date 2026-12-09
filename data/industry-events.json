@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T15:20:26+08:00",
-  "as_of": "2026-12-08",
+  "generated_at": "2026-12-09T14:16:09+08:00",
+  "as_of": "2026-12-09",
   "timezone": "Asia/Shanghai",
   "lookahead_days": 180,
   "milestones": [
@@ -36,7 +36,7 @@
       "source_url": "https://www.ces.tech/about-ces/about-ces/",
       "source_title": "CES Future Show Dates",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_text",
         "http_status": 200,
@@ -52,7 +52,7 @@
         "candidate_hash": "39ce372dc777eb54",
         "text_date_match": true
       },
-      "days_remaining": 29,
+      "days_remaining": 28,
       "reminder_band": "thirty_days",
       "within_lookahead": true,
       "has_material_change": false
@@ -76,17 +76,27 @@
       "status": "confirmed",
       "start_date": "2027-03-01",
       "end_date": "2027-03-04",
-      "location": "Barcelona, Spain",
+      "location": "Fira Gran Via, Barcelona, Spain",
       "format": "in-person",
       "source_url": "https://www.mwcbarcelona.com/about/",
       "source_title": "MWC Barcelona 2027 event details",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
-        "ok": false,
-        "method": null,
-        "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mwcbarcelona.com/about/"
+        "checked_at": "2026-12-09T14:16:09+08:00",
+        "ok": true,
+        "method": "official_jsonld",
+        "http_status": 200,
+        "registration_open": true,
+        "agenda_published": true,
+        "structured_candidate": {
+          "name": "MWC Barcelona",
+          "start_date": "2027-03-01",
+          "end_date": "2027-03-04",
+          "location": "Fira Gran Via, Barcelona, Spain",
+          "attendance_mode": ""
+        },
+        "candidate_hash": "b04f8c618bd1b456"
       },
-      "days_remaining": 83,
+      "days_remaining": 82,
       "reminder_band": "ninety_days",
       "within_lookahead": true,
       "has_material_change": true
@@ -99,23 +109,23 @@
       "changes": [
         {
           "field": "location",
-          "old": "Fira Gran Via, Barcelona, Spain",
-          "new": "Barcelona, Spain"
+          "old": "Barcelona, Spain",
+          "new": "Fira Gran Via, Barcelona, Spain"
         },
         {
           "field": "verification.registration_open",
-          "old": true,
-          "new": null
+          "old": null,
+          "new": true
         },
         {
           "field": "verification.agenda_published",
-          "old": true,
-          "new": null
+          "old": null,
+          "new": true
         },
         {
           "field": "verification.candidate_hash",
-          "old": "b04f8c618bd1b456",
-          "new": null
+          "old": null,
+          "new": "b04f8c618bd1b456"
         }
       ]
     }
@@ -123,9 +133,9 @@
   "source_check": {
     "configured": 19,
     "checked": 19,
-    "successful": 16,
-    "structured_matches": 0,
-    "date_matches": 3,
+    "successful": 17,
+    "structured_matches": 1,
+    "date_matches": 4,
     "review_required": 0
   },
   "events": [
@@ -151,7 +161,7 @@
       "source_url": "https://www.ces.tech/about-ces/about-ces/",
       "source_title": "CES Future Show Dates",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_text",
         "http_status": 200,
@@ -167,7 +177,7 @@
         "candidate_hash": "39ce372dc777eb54",
         "text_date_match": true
       },
-      "days_remaining": 29,
+      "days_remaining": 28,
       "reminder_band": "thirty_days",
       "within_lookahead": true,
       "has_material_change": false
@@ -191,17 +201,27 @@
       "status": "confirmed",
       "start_date": "2027-03-01",
       "end_date": "2027-03-04",
-      "location": "Barcelona, Spain",
+      "location": "Fira Gran Via, Barcelona, Spain",
       "format": "in-person",
       "source_url": "https://www.mwcbarcelona.com/about/",
       "source_title": "MWC Barcelona 2027 event details",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
-        "ok": false,
-        "method": null,
-        "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mwcbarcelona.com/about/"
+        "checked_at": "2026-12-09T14:16:09+08:00",
+        "ok": true,
+        "method": "official_jsonld",
+        "http_status": 200,
+        "registration_open": true,
+        "agenda_published": true,
+        "structured_candidate": {
+          "name": "MWC Barcelona",
+          "start_date": "2027-03-01",
+          "end_date": "2027-03-04",
+          "location": "Fira Gran Via, Barcelona, Spain",
+          "attendance_mode": ""
+        },
+        "candidate_hash": "b04f8c618bd1b456"
       },
-      "days_remaining": 83,
+      "days_remaining": 82,
       "reminder_band": "ninety_days",
       "within_lookahead": true,
       "has_material_change": true
@@ -229,7 +249,7 @@
       "source_url": "https://www.nvidia.com/gtc/faq/",
       "source_title": "GTC 2027 Conference FAQs",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_text",
         "http_status": 200,
@@ -245,7 +265,7 @@
         "candidate_hash": "30ac3f3df71e9ef9",
         "text_date_match": true
       },
-      "days_remaining": 96,
+      "days_remaining": 95,
       "reminder_band": null,
       "within_lookahead": true,
       "has_material_change": false
@@ -273,7 +293,7 @@
       "source_url": "https://www.computextaipei.com.tw/en/news/A9462967BB2D7702/info.html",
       "source_title": "COMPUTEX 2026 concludes and confirms 2027 dates",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_text",
         "http_status": 200,
@@ -289,7 +309,7 @@
         "candidate_hash": "3e7e1878289d3ec0",
         "text_date_match": true
       },
-      "days_remaining": 175,
+      "days_remaining": 174,
       "reminder_band": null,
       "within_lookahead": true,
       "has_material_change": false
@@ -318,7 +338,7 @@
       "source_url": "https://ir.amd.com/news-events/financial-analyst-day",
       "source_title": "AMD Financial Analyst Day",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
@@ -354,7 +374,7 @@
       "source_url": "https://developer.apple.com/wwdc/",
       "source_title": "Apple Developer WWDC",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
@@ -390,7 +410,7 @@
       "source_url": "https://developer.arm.com/developer",
       "source_title": "Arm Developer",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
@@ -424,7 +444,7 @@
       "source_url": "https://io.google/",
       "source_title": "Google I/O",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
@@ -459,7 +479,7 @@
       "source_url": "https://www.intel.com/content/www/us/en/events/overview.html",
       "source_title": "Intel Events",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
@@ -494,7 +514,7 @@
       "source_url": "https://www.intel.com/content/www/us/en/support/articles/000096384/programs.html",
       "source_title": "Intel Client Ecosystem Symposium access",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
@@ -529,7 +549,7 @@
       "source_url": "https://build.microsoft.com/",
       "source_title": "Microsoft Build",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
@@ -564,7 +584,7 @@
       "source_url": "https://www.worldaic.com.cn/",
       "source_title": "世界人工智能大会",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
@@ -598,7 +618,7 @@
       "source_url": "https://learn.microsoft.com/windows-hardware/",
       "source_title": "Windows Hardware Developer",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
@@ -634,12 +654,12 @@
       "source_title": "AMD Events and Conferences",
       "note": "官方活动页列出 7 月 22–23 日；7 月 23 日为旗舰发布与直播主日程。",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": false,
         "method": null,
         "error": "ReadTimeout: HTTPSConnectionPool(host='www.amd.com', port=443): Read timed out. (read timeout=12)"
       },
-      "days_remaining": -139,
+      "days_remaining": -140,
       "reminder_band": null,
       "within_lookahead": false,
       "has_material_change": false
@@ -667,14 +687,14 @@
       "source_url": "https://www.hotchips.org/",
       "source_title": "Hot Chips 2026",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
         "registration_open": true,
         "agenda_published": false
       },
-      "days_remaining": -107,
+      "days_remaining": -108,
       "reminder_band": null,
       "within_lookahead": false,
       "has_material_change": false
@@ -702,14 +722,14 @@
       "source_url": "https://ignite.microsoft.com/",
       "source_title": "Microsoft Ignite 2026",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
         "registration_open": true,
         "agenda_published": true
       },
-      "days_remaining": -21,
+      "days_remaining": -22,
       "reminder_band": null,
       "within_lookahead": false,
       "has_material_change": false
@@ -736,12 +756,12 @@
       "source_url": "https://www.opencompute.org/summit/global-summit",
       "source_title": "2026 OCP Global Summit",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": false,
         "method": null,
         "error": "HTTPError: 404 Client Error: Not Found for url: https://www.opencompute.org/summit/global-summit"
       },
-      "days_remaining": -57,
+      "days_remaining": -58,
       "reminder_band": null,
       "within_lookahead": false,
       "has_material_change": false
@@ -773,14 +793,14 @@
       "source_url": "https://sc26.supercomputing.org/all-dates-deadlines/",
       "source_title": "SC26 All Dates & Deadlines",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
         "registration_open": true,
         "agenda_published": false
       },
-      "days_remaining": -23,
+      "days_remaining": -24,
       "reminder_band": null,
       "within_lookahead": false,
       "has_material_change": false
@@ -808,14 +828,14 @@
       "source_url": "https://www.qualcomm.com/snapdragon/news/the-new-snapdragon-insiders-access-program-is-here--now-availabl",
       "source_title": "Snapdragon Insiders Access Program 2026",
       "verification": {
-        "checked_at": "2026-12-08T15:20:26+08:00",
+        "checked_at": "2026-12-09T14:16:09+08:00",
         "ok": true,
         "method": "official_page",
         "http_status": 200,
         "registration_open": false,
         "agenda_published": false
       },
-      "days_remaining": -77,
+      "days_remaining": -78,
       "reminder_band": null,
       "within_lookahead": false,
       "has_material_change": false
