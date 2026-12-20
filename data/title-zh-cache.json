@@ -31553,5 +31553,7 @@
   "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz": "华硕 ROG Strix XG259QWPG Ace 25 英寸 OLED 电竞游戏显示器评测：540 Hz 全高清",
   "summary_zh|Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.": "Nvidia 将未经授权访问其硬件的责任转嫁给了云服务提供商。",
   "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs": "Nvidia 的新规则迫使 AI 云追踪谁真正租用了他们的 AI GPU",
-  "Congrats to @MistralAI and @nvidia on NemoChonk Flash! Western labs are catching up in open models with new architectures. All 40 Gated DeltaProduct layers keep just 50 MiB of state per sequence. At 1M context, each of…": "祝贺 NemoChonk Flash 上的 @MistralAI 和 @nvidia！西方实验室正在采用新架构的开放模型迎头赶上。所有 40 个门控 DeltaProduct 层每个序列仅保留 50 MiB 的状态。在 1M 上下文中，每个..."
+  "Congrats to @MistralAI and @nvidia on NemoChonk Flash! Western labs are catching up in open models with new architectures. All 40 Gated DeltaProduct layers keep just 50 MiB of state per sequence. At 1M context, each of…": "祝贺 NemoChonk Flash 上的 @MistralAI 和 @nvidia！西方实验室正在采用新架构的开放模型迎头赶上。所有 40 个门控 DeltaProduct 层每个序列仅保留 50 MiB 的状态。在 1M 上下文中，每个...",
+  "summary_zh|Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land": "繁忙的机架、完整的变电站、世界上最高的冷却塔和等待芯片、电力和土地的大型管道",
+  "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market": "中国西部德克萨斯州：内蒙古34GW数据中心市场内部"
 }
