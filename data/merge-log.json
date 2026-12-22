@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-21T20:11:10.519444Z",
+  "generated_at": "2026-12-22T03:51:20.966890Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 0,
-  "events": []
+  "total_events": 1,
+  "events": [
+    {
+      "story_id": "story_5271cc43fc47",
+      "item_id": "0e5372549bba7426f0248a46c4a1ca4acf209dac",
+      "merged_into": "story_5271cc43fc47",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    }
+  ]
 }
