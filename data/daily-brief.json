@@ -1,6 +1,163 @@
 {
-  "generated_at": "2026-12-23T14:48:35.756869Z",
+  "generated_at": "2026-12-24T03:10:52.062337Z",
   "window_hours": 24,
-  "total_items": 0,
-  "items": []
+  "total_items": 1,
+  "items": [
+    {
+      "story_id": "story_1bcd3136fa25",
+      "title": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级 / Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+      "primary_url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+      "source": "Tom's Hardware",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "ce1924edd8557802e7d3af3dfaba6b66aaf3af67",
+          "title": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级 / Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+          "title_zh": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级",
+          "title_en": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+          "title_original": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+          "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+          "summary_zh": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级",
+          "recommend_reason_zh": null,
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+          "source": "Tom's Hardware",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-23T14:30:00Z",
+          "personal_interest_match": true,
+          "personal_interest_categories": [
+            "pc"
+          ],
+          "personal_interest_signals": [
+            "amd"
+          ],
+          "personal_interest_reason": "matched_interest"
+        },
+        {
+          "id": "0b284f210b5f6e6a4e50d36711cf486a9ff81229",
+          "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+          "title_zh": null,
+          "title_en": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+          "title_original": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+          "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+          "summary_zh": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级",
+          "recommend_reason_zh": null,
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+          "source": "Tom's Hardware",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-23T14:30:00Z",
+          "personal_interest_match": true,
+          "personal_interest_categories": [
+            "pc"
+          ],
+          "personal_interest_signals": [
+            "amd"
+          ],
+          "personal_interest_reason": "matched_interest"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Tom's Hardware"
+      ],
+      "items": [
+        {
+          "id": "ce1924edd8557802e7d3af3dfaba6b66aaf3af67",
+          "title": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级 / Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+          "title_zh": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级",
+          "title_en": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+          "title_original": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+          "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+          "summary_zh": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级",
+          "recommend_reason_zh": null,
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+          "source": "Tom's Hardware",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-23T14:30:00Z",
+          "personal_interest_match": true,
+          "personal_interest_categories": [
+            "pc"
+          ],
+          "personal_interest_signals": [
+            "amd"
+          ],
+          "personal_interest_reason": "matched_interest"
+        },
+        {
+          "id": "0b284f210b5f6e6a4e50d36711cf486a9ff81229",
+          "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+          "title_zh": null,
+          "title_en": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+          "title_original": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+          "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+          "summary_zh": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级",
+          "recommend_reason_zh": null,
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+          "source": "Tom's Hardware",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-23T14:30:00Z",
+          "personal_interest_match": true,
+          "personal_interest_categories": [
+            "pc"
+          ],
+          "personal_interest_signals": [
+            "amd"
+          ],
+          "personal_interest_reason": "matched_interest"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.3723,
+      "importance": 0.3723,
+      "importance_score": 0.3723,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.138,
+        "source_tier": 0.5,
+        "ai_relevance": 0.23,
+        "recency": 0.8327,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T14:30:00Z",
+      "latest_at": "2026-12-23T14:30:00Z",
+      "primary_item": {
+        "id": "ce1924edd8557802e7d3af3dfaba6b66aaf3af67",
+        "title": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级 / Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+        "title_zh": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级",
+        "title_en": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+        "title_original": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+        "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+        "summary_zh": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级",
+        "recommend_reason_zh": null,
+        "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+        "source": "Tom's Hardware",
+        "source_name": "OPML RSS",
+        "site_id": "opmlrss",
+        "published_at": "2026-12-23T14:30:00Z",
+        "personal_interest_match": true,
+        "personal_interest_categories": [
+          "pc"
+        ],
+        "personal_interest_signals": [
+          "amd"
+        ],
+        "personal_interest_reason": "matched_interest"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 0,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-24T03:11:08.766131Z"
+      }
+    }
+  ]
 }

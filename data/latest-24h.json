@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-23T14:48:35.756869Z",
+  "generated_at": "2026-12-24T03:10:52.062337Z",
   "window_hours": 24,
-  "total_items": 28,
-  "total_items_ai_raw": 28,
-  "total_items_raw": 40,
-  "total_items_all_mode": 28,
+  "total_items": 33,
+  "total_items_ai_raw": 33,
+  "total_items_raw": 47,
+  "total_items_all_mode": 33,
   "topic_filter": "personal_ai_pc_server_interest_v1",
   "ai_relevance_threshold": 0.65,
-  "archive_total": 746,
+  "archive_total": 743,
   "site_count": 2,
-  "source_count": 4,
+  "source_count": 3,
   "site_stats": [
     {
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
-      "count": 26,
-      "raw_count": 37
+      "count": 31,
+      "raw_count": 42
     },
     {
       "site_id": "xapi",
       "site_name": "X API",
       "count": 2,
-      "raw_count": 3
+      "raw_count": 5
     }
   ],
   "creator_window_days": 7,
@@ -30,6 +30,268 @@
   "creator_items_all": [],
   "items": [
     {
+      "id": "2d0b9da77eb9731d417a1e31ee7963d9c2e0faf1",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "TrendForce News",
+      "title": "[News] Intel Chief Lip-Bu Tan’s New VC Fund Secures $80M, Draws Microsoft and MediaTek CEOs as Backers",
+      "url": "https://www.trendforce.com/news/2026/12/24/news-intel-ceo-lip-bu-tans-new-vc-fund-reportedly-secures-over-80m-draws-microsoft-and-mediatek-ceos-as-backers",
+      "published_at": "2026-12-24T15:59:59Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc"
+      ],
+      "personal_interest_signals": [
+        "intel",
+        "mediatek"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "[News] Intel Chief Lip-Bu Tan’s New VC Fund Secures $80M, Draws Microsoft and MediaTek CEOs as Backers",
+      "title_en": "[News] Intel Chief Lip-Bu Tan’s New VC Fund Secures $80M, Draws Microsoft and MediaTek CEOs as Backers",
+      "title_zh": null,
+      "title_bilingual": "[News] Intel Chief Lip-Bu Tan’s New VC Fund Secures $80M, Draws Microsoft and MediaTek CEOs as Backers"
+    },
+    {
+      "id": "b94977e17324826025715bdf57b76d122975e717",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "TrendForce News",
+      "title": "[News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push",
+      "url": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push",
+      "published_at": "2026-12-24T15:59:59Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "infra_compute",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "chip"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "pc",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "amd",
+        "hbm",
+        "memory",
+        "nvidia",
+        "sk hynix"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "[News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push",
+      "title_en": "[News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push",
+      "title_zh": null,
+      "title_bilingual": "[News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push"
+    },
+    {
+      "id": "bd6024696a997acbb8e8fef3370aab0fd63c0219",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "TrendForce News",
+      "title": "[News] SpaceX Reportedly Emerges as NVIDIA’s Top Customer, with $250B in Chip Spending Expected in 2027",
+      "url": "https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027",
+      "published_at": "2026-12-24T15:59:59Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "chip"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "nvidia"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "[News] SpaceX Reportedly Emerges as NVIDIA’s Top Customer, with $250B in Chip Spending Expected in 2027",
+      "title_en": "[News] SpaceX Reportedly Emerges as NVIDIA’s Top Customer, with $250B in Chip Spending Expected in 2027",
+      "title_zh": "[新闻] 据报道 SpaceX 成为 NVIDIA 最大客户，预计 2027 年芯片支出将达到 250B 美元",
+      "title_bilingual": "[新闻] 据报道 SpaceX 成为 NVIDIA 最大客户，预计 2027 年芯片支出将达到 250B 美元 / [News] SpaceX Reportedly Emerges as NVIDIA’s Top Customer, with $250B in Chip Spending Expected in 2027"
+    },
+    {
+      "id": "b55479bd1b85c1a9b8ee89e9e365a432d79e6d70",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
+      "published_at": "2026-12-23T20:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "YouTuber Morph streams GTA 6 from an Xbox Series X to a Clearblue pregnancy test fitted with a 160 x 80 screen.",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc"
+      ],
+      "personal_interest_signals": [
+        "pc"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "title_en": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "title_zh": null,
+      "title_bilingual": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "summary_zh": "YouTuber Morph 将 GTA 6 从 Xbox Series X 传输到配备 160 x 80 屏幕的 Clearblue 妊娠测试仪。"
+    },
+    {
+      "id": "2aff376bc631a11ba0ed9c1af884b8d6fd4db9df",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "published_at": "2026-12-23T17:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "nvidia",
+        "windows"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "title_en": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "title_zh": null,
+      "title_bilingual": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "summary_zh": "据报道，Nvidia 应用程序覆盖层中的一个错误导致它在单个屏幕截图后重新索引用户的整个捕获图库。"
+    },
+    {
+      "id": "0d3ff6d244c609fc8076931d5541e3cbed0e652e",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+      "published_at": "2026-12-23T16:40:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "chip"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "nvidia"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "title_en": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "title_zh": "2023 年至 2026 年，中国企业签署了价值超过 5.12 亿美元的受限 Nvidia 芯片协议",
+      "title_bilingual": "2023 年至 2026 年，中国企业签署了价值超过 5.12 亿美元的受限 Nvidia 芯片协议 / Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "summary_zh": "对公开文件的调查显示，中国企业在 2023 年至 2026 年期间订购了价值数百万美元的 Nvidia AI 芯片。"
+    },
+    {
+      "id": "e0f2ade3189ee8d4f122c2774471a2a052829606",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+      "published_at": "2026-12-23T16:20:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.",
+      "ai_is_related": true,
+      "ai_score": 0.67,
+      "ai_label": "ai_general",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "data center"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "title_en": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "title_zh": "电网瓶颈已经导致中国在内蒙古的 34 吉瓦人工智能数据中心建设放缓",
+      "title_bilingual": "电网瓶颈已经导致中国在内蒙古的 34 吉瓦人工智能数据中心建设放缓 / Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "summary_zh": "内蒙古拥有丰富的发电能力，但当地的配电基础设施扩张速度不够快，无法满足新数据中心的需求。"
+    },
+    {
       "id": "e70c30602899a2dccb8a1e0a3bd71a340aeefb18",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -38,7 +300,7 @@
       "url": "https://www.trendforce.com/news/2026/12/23/deep-dive-match-act-puts-chinas-duv-access-in-focus-how-well-stocked-are-cxmt-and-ymtc",
       "published_at": "2026-12-23T15:59:59Z",
       "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
       "summary": "",
       "ai_is_related": false,
       "ai_score": 0.15,
@@ -144,7 +406,7 @@
       "url": "https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks",
       "published_at": "2026-12-23T15:59:59Z",
       "first_seen_at": "2026-12-23T14:48:35.756869Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
       "summary": "",
       "ai_is_related": true,
       "ai_score": 0.67,
@@ -172,6 +434,123 @@
       "title_en": "[News] Samsung, Broadcom Reportedly Advance Panel-Level Packaging for AI XPUs with 12 HBM Stacks",
       "title_zh": "[新闻] 据报道，三星、博通通过 12 个 HBM 堆栈推进 AI XPU 的面板级封装",
       "title_bilingual": "[新闻] 据报道，三星、博通通过 12 个 HBM 堆栈推进 AI XPU 的面板级封装 / [News] Samsung, Broadcom Reportedly Advance Panel-Level Packaging for AI XPUs with 12 HBM Stacks"
+    },
+    {
+      "id": "a5c6e50959e8621cefe96d456887b0dbe9c7aa0c",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+      "published_at": "2026-12-23T15:51:50Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Endor Labs researcher Peyton Kennedy found that Odysseus, the self-hosted AI harness and workspace created by PewDiePie, is vulnerable to malicious prompt injection through RSS headlines and URLs, CalDAV invites and MCP calendar output, plus users' personal notes and tasks. The critical flaw is patched in the latest Odysseus developer build, but a stable release containing the patch is not available at this time.",
+      "ai_is_related": true,
+      "ai_score": 0.71,
+      "ai_label": "agent_workflow",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "prompt"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai"
+      ],
+      "personal_interest_signals": [
+        "agent",
+        "ai",
+        "ai agent"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+      "title_en": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+      "title_zh": "PewDiePie 的“未经审查”Odysseus AI 代理遭遇严重的提示注入缺陷",
+      "title_bilingual": "PewDiePie 的“未经审查”Odysseus AI 代理遭遇严重的提示注入缺陷 / PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+      "summary_zh": "Endor Labs 研究员 Peyton Kennedy 发现，由 PewDiePie 创建的自托管 AI 工具和工作区 Odysseus 很容易通过 RSS 标题和 URL、CalDAV 邀请和 MCP 日历输出以及用户的个人笔记和任务受到恶意提示注入。该关键缺陷已在最新的 Odysseus 开发人员版本中修复，但目前还没有包含该补丁的稳定版本。"
+    },
+    {
+      "id": "938e32240feaf4bb35c2802b830162944699b42f",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "published_at": "2026-12-23T15:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+      "ai_is_related": true,
+      "ai_score": 0.76,
+      "ai_label": "agent_workflow",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "chip",
+        "cuda",
+        "gpu"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "nvidia"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "title_en": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "title_zh": null,
+      "title_bilingual": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "summary_zh": "定制芯片的激增将如何影响人工智能和高性能计算市场的未来？我们还探讨了专用 GPU 的未来。"
+    },
+    {
+      "id": "ce1924edd8557802e7d3af3dfaba6b66aaf3af67",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+      "published_at": "2026-12-23T14:30:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "gpu"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc"
+      ],
+      "personal_interest_signals": [
+        "amd"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "title_en": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "title_zh": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级",
+      "title_bilingual": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级 / Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "summary_zh": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级"
     },
     {
       "id": "0b284f210b5f6e6a4e50d36711cf486a9ff81229",
@@ -209,6 +588,46 @@
       "title_zh": null,
       "title_bilingual": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
       "summary_zh": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级"
+    },
+    {
+      "id": "46390353466591beacee0d552993b80a0b7c2b2e",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+      "published_at": "2026-12-23T14:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026. This is on top of Samsung's profit-sharing program that union members approved in May. Employees in Samsung's device division were allocated a 25% performance bonus for H2, highlighting the wage disparity that the AI boom has created within leading manufacturers.",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "semiconductor"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "samsung",
+        "semiconductor"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "title_en": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "title_zh": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金",
+      "title_bilingual": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金 / Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "summary_zh": "三星电子将在 2026 年下半年向半导体工人支付高达基本工资 100% 的绩效奖金。这是在工会成员 5 月份批准的三星利润分享计划的基础上进行的。三星设备部门的员工在下半年获得了 25% 的绩效奖金，凸显了人工智能热潮在领先制造商内部造成的工资差距。"
     },
     {
       "id": "e1dfe010442c7c9ba86d5290a2f769be5dd218d7",
@@ -252,6 +671,45 @@
       "summary_zh": "三星电子将在 2026 年下半年向半导体工人支付高达基本工资 100% 的绩效奖金。这是在工会成员 5 月份批准的三星利润分享计划的基础上进行的。三星设备部门的员工在下半年获得了 25% 的绩效奖金，凸显了人工智能热潮在领先制造商内部造成的工资差距。"
     },
     {
+      "id": "6e9c77e8a12286088c73f70ed569c838d0197f05",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+      "published_at": "2026-12-23T13:30:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is aligned with Chinese state interests.",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "agent_workflow",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "chip"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "semiconductor"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+      "title_en": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+      "title_zh": null,
+      "title_bilingual": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+      "summary_zh": "身份和访问管理公司 Okta 发现了一种针对半导体公司和美国政府机构的代理人工智能驱动攻击的新模式，该攻击来自一个它认为符合中国国家利益的组织。"
+    },
+    {
       "id": "6c04687b7677804ddb112d8becf910f1ac4e68ea",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -289,6 +747,44 @@
       "title_zh": null,
       "title_bilingual": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US  — ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions",
       "summary_zh": "身份和访问管理公司 Okta 发现了一种针对半导体公司和美国政府机构的代理人工智能驱动攻击的新模式，该攻击来自一个它认为符合中国国家利益的组织。"
+    },
+    {
+      "id": "105ef39613949c3a52abe07355f5820e5ef5b94c",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+      "published_at": "2026-12-23T13:18:13Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: installing SteamOS on an Nvidia machine is an awkward and not entirely straightforward process.",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "gpu"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "gpu",
+        "nvidia"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "title_en": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "title_zh": "最新的 SteamOS 预览版使 Nvidia GPU 终于可以使用了",
+      "title_bilingual": "最新的 SteamOS 预览版使 Nvidia GPU 终于可以使用了 / Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "summary_zh": "Valve 将 SteamOS 3.10.2 称为“一个小更新”，但 Reddit 用户表示，它解锁了近乎稳定的 Nvidia GPU 支持，并且不需要任何破解方法。这是朝着 Valve 今年早些时候承诺的开箱即用的绿色团队支持迈出的有意义的一步。只有一个问题：在 Nvidia 机器上安装 SteamOS 是一个尴尬且不完全简单的过程。"
     },
     {
       "id": "9e581a954aec8b423029068f994f6e5bedaa3145",
@@ -329,6 +825,43 @@
       "summary_zh": "Valve 将 SteamOS 3.10.2 称为“一个小更新”，但 Reddit 用户表示，它解锁了近乎稳定的 Nvidia GPU 支持，并且不需要任何破解方法。这是朝着 Valve 今年早些时候承诺的开箱即用的绿色团队支持迈出的有意义的一步。只有一个问题：在 Nvidia 机器上安装 SteamOS 是一个尴尬且不完全简单的过程。"
     },
     {
+      "id": "a3d40f229e71ce03fa36da455950daeae8ede090",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+      "published_at": "2026-12-23T13:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Kioxia won JAXA funding to develop SSD firmware that uses high temperatures in low-Earth orbit to restore worn flash memory.",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "kioxia",
+        "memory",
+        "ssd"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+      "title_en": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+      "title_zh": "Kioxia 正在教授现成 SSD 在轨道上在高达 150°C 的温度下进行自我修复",
+      "title_bilingual": "Kioxia 正在教授现成 SSD 在轨道上在高达 150°C 的温度下进行自我修复 / Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+      "summary_zh": "Kioxia 赢得了 JAXA 的资助，用于开发 SSD 固件，该固件利用近地轨道的高温来恢复磨损的闪存。"
+    },
+    {
       "id": "3bfc5c9f52b1b0ef9497687a5acb874c24f3da65",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -364,6 +897,43 @@
       "title_zh": null,
       "title_bilingual": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit — Japan-backed project targets orbiting data centers and cosmic ray resilience",
       "summary_zh": "Kioxia 赢得了 JAXA 的资助，用于开发 SSD 固件，该固件利用近地轨道的高温来恢复磨损的闪存。"
+    },
+    {
+      "id": "85fe82dae351f87f5ae33f9e5cc7f01c0c1fe2db",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Save $456 on a new PC build with 32GB of memory with this bundle",
+      "url": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
+      "published_at": "2026-12-23T12:50:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Best Buy bundle gets you started on a powerful new gaming PC for $849",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "memory",
+        "pc"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Save $456 on a new PC build with 32GB of memory with this bundle",
+      "title_en": "Save $456 on a new PC build with 32GB of memory with this bundle",
+      "title_zh": "使用此捆绑包购买配备 32GB 内存的新电脑可节省 456 美元",
+      "title_bilingual": "使用此捆绑包购买配备 32GB 内存的新电脑可节省 456 美元 / Save $456 on a new PC build with 32GB of memory with this bundle",
+      "summary_zh": "Best Buy 捆绑包让您以 849 美元的价格开始购买功能强大的新型游戏电脑"
     },
     {
       "id": "c8d366fa589ef2e7a1db5006668450b14d44e92b",
@@ -403,6 +973,46 @@
       "title_zh": null,
       "title_bilingual": "Save $456 on a new PC build with 32GB of memory with this bundle — DDR5-6000 RAM, AMD Ryzen 7 9800X3D and MSI MAG B850 Tomahawk for $849",
       "summary_zh": "Best Buy 捆绑包让您以 849 美元的价格开始购买功能强大的新型游戏电脑"
+    },
+    {
+      "id": "856b77ab274f933212763f808f41359297e8b90d",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "published_at": "2026-12-23T12:30:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "dram",
+        "nand",
+        "semiconductor",
+        "server"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "title_en": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "title_zh": "集邦咨询预测 2027 年 NAND 闪存将出现轻微供过于求，DRAM 供应将有所改善",
+      "title_bilingual": "集邦咨询预测 2027 年 NAND 闪存将出现轻微供过于求，DRAM 供应将有所改善 / TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "summary_zh": "半导体分析公司 TrendForce 表示，美国工业和安全局对中国人工智能实验室远程访问美国加速器的打击将导致服务器需求下降，可能会降低 2027 年 DRAM 和 NAND 的定价。"
     },
     {
       "id": "55e7af826a1277df27ec34d8a41eeaa4a2d2bac5",
@@ -449,6 +1059,41 @@
       "summary_zh": "半导体分析公司 TrendForce 表示，美国工业和安全局对中国人工智能实验室远程访问美国加速器的打击将导致服务器需求下降，可能会降低 2027 年 DRAM 和 NAND 的定价。"
     },
     {
+      "id": "ceaa9bf20baf80497233b0beb40054aac57efbf3",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
+      "published_at": "2026-12-23T11:30:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. Team Buddies is the latest example.",
+      "ai_is_related": true,
+      "ai_score": 0.67,
+      "ai_label": "ai_general",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai"
+      ],
+      "personal_interest_signals": [
+        "ai"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+      "title_en": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+      "title_zh": "Rogue 开发者出售未经许可的 PS1 经典游戏 AI-slop 重制版，“漏洞百出”",
+      "title_bilingual": "Rogue 开发者出售未经许可的 PS1 经典游戏 AI-slop 重制版，“漏洞百出” / Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+      "summary_zh": "Steam 游戏领域出现了一种新的骗局趋势，狡猾的开发者会在没有权利的情况下发布经典视频游戏的重制版或重启版。 Team Buddies 是最新的例子。"
+    },
+    {
       "id": "44ad1a1f9c945bfd92a49fe9d59cec4bc49f31a9",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -482,6 +1127,43 @@
       "title_zh": null,
       "title_bilingual": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
       "summary_zh": "Steam 游戏领域出现了一种新的骗局趋势，狡猾的开发者会在没有权利的情况下发布经典视频游戏的重制版或重启版。 Team Buddies 是最新的例子。"
+    },
+    {
+      "id": "5d819ebbb96a25883a2f6a7beca4fbdd6997f6aa",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+      "published_at": "2026-12-23T11:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
+      "ai_is_related": true,
+      "ai_score": 0.71,
+      "ai_label": "model_release",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "gpt"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc"
+      ],
+      "personal_interest_signals": [
+        "audio"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "ChatGPT Astra decodes handwriting from audio recording of a person writing",
+      "title_en": "ChatGPT Astra decodes handwriting from audio recording of a person writing",
+      "title_zh": "ChatGPT Astra 从一个人书写的录音中解码手写内容",
+      "title_bilingual": "ChatGPT Astra 从一个人书写的录音中解码手写内容 / ChatGPT Astra decodes handwriting from audio recording of a person writing",
+      "summary_zh": "虽然 65% 听起来很低，但仅通过听笔触就能猜出某人写了什么仍然是一项壮举。"
     },
     {
       "id": "18870b1c77b52cf2a39781cc465ea1044bff6bfa",
@@ -521,533 +1203,22 @@
       "summary_zh": "虽然 65% 听起来很低，但仅通过听笔触就能猜出某人写了什么仍然是一项壮举。"
     },
     {
-      "id": "66ec8fc4f277b8b47971de65bed27429462374bb",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "The Information",
-      "title": "Jensen Huang Sticks to Unconventional Idea of Succession Planning",
-      "url": "https://www.theinformation.com/newsletters/the-briefing/jensen-huang-sticks-unconventional-idea-succession-planning",
-      "published_at": "2026-12-23T01:01:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "If Nvidia CEO Jensen Huang has learned anything from the events of the past few weeks, it didn’t include how to handle succession planning. As he made clear on a podcast interview with friendly venture capitalists Sarah Guo and Gavin Baker published on Tuesday, Huang thinks succession planning means “creating the conditions” (a phrase he... If Nvidia CEO Jensen Huang has learned anything from the events of the past few weeks, it didn’t...",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "nvidia"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Jensen Huang Sticks to Unconventional Idea of Succession Planning",
-      "title_en": "Jensen Huang Sticks to Unconventional Idea of Succession Planning",
-      "title_zh": "黄仁勋坚持非常规的继任计划理念",
-      "title_bilingual": "黄仁勋坚持非常规的继任计划理念 / Jensen Huang Sticks to Unconventional Idea of Succession Planning",
-      "summary_zh": "如果说英伟达首席执行官黄仁勋从过去几周的事件中学到了什么，那就不包括如何处理继任计划。正如黄仁勋在周二发表的对友好的风险投资家莎拉·郭和加文·贝克的播客采访中明确表示的那样，他认为继任计划意味着“创造条件”（他的这句话……如果说英伟达首席执行官黄仁勋从过去几周的事件中学到了什么的话，那它并没有……）"
-    },
-    {
-      "id": "1d60a8e1c3916ad6dec80424c2d4ea892aa1b692",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "The Information",
-      "title": "Salesforce AI Toll Could Be a Gift to Database Providers",
-      "url": "https://www.theinformation.com/newsletters/applied-ai/salesforce-ai-toll-gift-database-providers",
-      "published_at": "2026-12-22T22:39:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Salesforce, Workday or ServiceNow are still growing, and few large customers are ripping out their apps. But as each of them deals with SaaSpocalypse-esque threats, database providers are picking up some of the AI-related revenues those software companies want.One example is ClickHouse, whose database analyzes large volumes of data. The... Salesforce, Workday or ServiceNow are still growing, and few large customers are ripping out...",
-      "ai_is_related": true,
-      "ai_score": 0.67,
-      "ai_label": "ai_general",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai"
-      ],
-      "personal_interest_signals": [
-        "ai"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Salesforce AI Toll Could Be a Gift to Database Providers",
-      "title_en": "Salesforce AI Toll Could Be a Gift to Database Providers",
-      "title_zh": "Salesforce AI 收费可能是送给数据库提供商的礼物",
-      "title_bilingual": "Salesforce AI 收费可能是送给数据库提供商的礼物 / Salesforce AI Toll Could Be a Gift to Database Providers",
-      "summary_zh": "Salesforce、Workday 或 ServiceNow 仍在增长，很少有大客户会放弃他们的应用程序。但随着它们各自应对 SaaS 末日般的威胁，数据库提供商正在获取这些软件公司想要的一些与人工智能相关的收入。ClickHouse 就是一个例子，它的数据库分析大量数据。 Salesforce、Workday 或 ServiceNow 仍在增长，很少有大客户会退出……"
-    },
-    {
-      "id": "91d4c3e5fa403d6b446c2a78048bb732947761a8",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Tom's Hardware",
-      "title": "Longsys fights memory shortages with new LPDIMM form factor",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
-      "published_at": "2026-12-22T17:20:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Longsys just launched its LPDIMM, LPDDR5/5x on a replaceable SODIMM stick, combining the convenience of SODIMM with the performance of low-power memory.",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "memory"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Longsys fights memory shortages with new LPDIMM form factor",
-      "title_en": "Longsys fights memory shortages with new LPDIMM form factor",
-      "title_zh": "江波龙通过新的 LPDIMM 外形解决内存短缺问题",
-      "title_bilingual": "江波龙通过新的 LPDIMM 外形解决内存短缺问题 / Longsys fights memory shortages with new LPDIMM form factor",
-      "summary_zh": "江波龙刚刚推出了可更换 SODIMM 棒上的 LPDDR5/5x LPDIMM，将 SODIMM 的便利性与低功耗内存的性能结合在一起。"
-    },
-    {
-      "id": "14c9a740e010d8b1efd9b891697deab021028a7e",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Tom's Hardware",
-      "title": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
-      "url": "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review",
-      "published_at": "2026-12-22T17:00:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Tuned EXPO ULL sub-timings make the G.Skill Flare X5X DDR5-6000 C36 one of the fastest memory kits on the Ryzen platform.",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "pc",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "memory",
-        "ryzen"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
-      "title_en": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
-      "title_zh": "G.Skill Flare X5X DDR5-6000 C36 2x16GB评测：安静的外观，强大的EXPO ULL性能",
-      "title_bilingual": "G.Skill Flare X5X DDR5-6000 C36 2x16GB评测：安静的外观，强大的EXPO ULL性能 / G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
-      "summary_zh": "经过调整的 EXPO ULL 子时序使 G.Skill Flare X5X DDR5-6000 C36 成为 Ryzen 平台上最快的内存套件之一。"
-    },
-    {
-      "id": "55e85748ab9beef88757e3a27b963088e21eafaf",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Tom's Hardware",
-      "title": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
-      "published_at": "2026-12-22T16:46:09Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "The browser attack uses JavaScript to observe and identify delay patterns in GPU task completion. A machine learning model then correlates these patterns with specific websites, or even specific YouTube videos, that are open in the victim's browser. GPUScope is incredibly accurate in controlled tests, but real-world factors significantly reduce its accuracy, meaning there's little threat at this time.",
-      "ai_is_related": false,
-      "ai_score": 0.23,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [
-        "gpu"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "gpu",
-        "machine learning"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-      "title_en": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-      "title_zh": "新的“GPUScope”漏洞利用 GPU 活动跨 Chrome 和 Firefox 选项卡进行监视",
-      "title_bilingual": "新的“GPUScope”漏洞利用 GPU 活动跨 Chrome 和 Firefox 选项卡进行监视 / New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-      "summary_zh": "浏览器攻击使用 JavaScript 来观察和识别 GPU 任务完成中的延迟模式。然后，机器学习模型将这些模式与受害者浏览器中打开的特定网站甚至特定 YouTube 视频相关联。 GPUScope 在受控测试中非常准确，但现实世界的因素显着降低了其准确性，这意味着目前几乎没有威胁。"
-    },
-    {
-      "id": "87a55d77f7fb757baa3a1c919a2ff2fbb1a2a2da",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "The Information",
-      "title": "Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
-      "url": "https://www.theinformation.com/articles/debate-spacex-credit-ratings-shows-complexity-chip-financing",
-      "published_at": "2026-12-22T16:42:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Wall Street has been getting creative in putting together complex megafinancings to purchase the chips used by major AI companies. And these unprecedented deals have investors and credit analysts working hard to understand who’s most at risk of losing money in a worst-case scenario. It turns out the answer isn’t clear-cut. When Apollo and... Wall Street has been getting creative in putting together complex megafinancings to purchase the...",
-      "ai_is_related": false,
-      "ai_score": 0.23,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [
-        "chip"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai"
-      ],
-      "personal_interest_signals": [
-        "ai"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
-      "title_en": "Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
-      "title_zh": "关于 SpaceX 信用评级的争论显示了芯片融资的复杂性",
-      "title_bilingual": "关于 SpaceX 信用评级的争论显示了芯片融资的复杂性 / Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
-      "summary_zh": "华尔街一直在创造性地整合复杂的巨额融资来购买主要人工智能公司使用的芯片。这些前所未有的交易让投资者和信贷分析师努力了解在最坏的情况下谁最有可能亏损。事实证明答案并不明确。当阿波罗和......华尔街一直在创造性地整合复杂的巨额融资来购买......"
-    },
-    {
-      "id": "6952bcc50ea989a6d2ec93c1bdf9dd6556e4450f",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] China’s AI Data Center Boom Hits Snags as Over 60% of AI Compute Reportedly Sits Idle",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-chinas-ai-data-center-boom-hits-snags-as-over-60-of-ai-compute-reportedly-sits-idle",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T03:51:20.966890Z",
-      "last_seen_at": "2026-12-22T03:51:20.966890Z",
-      "summary": "",
-      "ai_is_related": true,
-      "ai_score": 0.67,
-      "ai_label": "ai_general",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "ai",
-        "data center"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] China’s AI Data Center Boom Hits Snags as Over 60% of AI Compute Reportedly Sits Idle",
-      "title_en": "[News] China’s AI Data Center Boom Hits Snags as Over 60% of AI Compute Reportedly Sits Idle",
-      "title_zh": "[新闻] 中国人工智能数据中心繁荣遭遇阻碍，据报道超过 60% 的人工智能计算闲置",
-      "title_bilingual": "[新闻] 中国人工智能数据中心繁荣遭遇阻碍，据报道超过 60% 的人工智能计算闲置 / [News] China’s AI Data Center Boom Hits Snags as Over 60% of AI Compute Reportedly Sits Idle"
-    },
-    {
-      "id": "8ab3434dc3b0f05c3b6b884e96615df777a5db2f",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point?",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-hbm-profit-share-at-samsung-and-sk-hynix-reportedly-to-fall-below-10-in-2026-will-2027-mark-a-turning-point",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T03:51:20.966890Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "hbm",
-        "samsung",
-        "sk hynix"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point?",
-      "title_en": "[News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point?",
-      "title_zh": "【新闻】三星、SK海力士2026年HBM利润占比传将跌破10%：2027年会是拐点吗？",
-      "title_bilingual": "【新闻】三星、SK海力士2026年HBM利润占比传将跌破10%：2027年会是拐点吗？ / [News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point?"
-    },
-    {
-      "id": "f36f45c904b4d9be17af0ee8a92af2addfb9a3f5",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T14:55:51.205399Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "infra_compute",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [
-        "chip"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai",
-        "pc",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "ai",
-        "intel",
-        "nvidia"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions",
-      "title_en": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions",
-      "title_zh": null,
-      "title_bilingual": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions"
-    },
-    {
-      "id": "aa85f5c91f6b200c0e1da5a2e85cbaf8d1b6fe0d",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] Samsung’s 2nm Exynos 2700 Retains LPDDR5X, Cuts Thermal Resistance by Up to 20% via SbS Packaging",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-samsungs-2nm-exynos-2700-retains-lpddr5x-cuts-thermal-resistance-by-up-to-20-via-sbs-packaging",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T14:55:51.205399Z",
-      "last_seen_at": "2026-12-23T03:16:32.680074Z",
-      "summary": "",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "samsung"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] Samsung’s 2nm Exynos 2700 Retains LPDDR5X, Cuts Thermal Resistance by Up to 20% via SbS Packaging",
-      "title_en": "[News] Samsung’s 2nm Exynos 2700 Retains LPDDR5X, Cuts Thermal Resistance by Up to 20% via SbS Packaging",
-      "title_zh": "【新闻】三星2nm Exynos 2700保留LPDDR5X，通过SbS封装热阻降低高达20%",
-      "title_bilingual": "【新闻】三星2nm Exynos 2700保留LPDDR5X，通过SbS封装热阻降低高达20% / [News] Samsung’s 2nm Exynos 2700 Retains LPDDR5X, Cuts Thermal Resistance by Up to 20% via SbS Packaging"
-    },
-    {
-      "id": "4fcc5ac5e8118b72b91fdd93565bd97803908b38",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T03:51:20.966890Z",
-      "last_seen_at": "2026-12-22T14:55:51.205399Z",
-      "summary": "",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "infra_compute",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [
-        "chip"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "ai",
-        "foundry",
-        "server"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts",
-      "title_en": "[News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts",
-      "title_zh": "【新闻】美国众议院通过芯片出口法案，台湾ASIC、AI服务器及代工订单面临潜在转变",
-      "title_bilingual": "【新闻】美国众议院通过芯片出口法案，台湾ASIC、AI服务器及代工订单面临潜在转变 / [News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts"
-    },
-    {
-      "id": "bf11e5bb64eb90961243a26030dbeeab332a62fb",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Tom's Hardware",
-      "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
-      "published_at": "2026-12-22T15:40:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted workflows are changing Linux development, will be widely available after Linux kernel 7.5's stable release in early 2027.",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai"
-      ],
-      "personal_interest_signals": [
-        "ai"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "title_en": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "title_zh": "Linux 7.5 使廉价 USB 闪存驱动器的速度提高了 3 倍",
-      "title_bilingual": "Linux 7.5 使廉价 USB 闪存驱动器的速度提高了 3 倍 / Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "summary_zh": "Linux 7.5 的新内核补丁解决了一个持续多年的问题，即安装 FAT32 的 USB 3.0 闪存驱动器的写入速度可能会减半。该修复程序为了解人工智能辅助工作流程如何改变 Linux 开发提供了一个窗口，该修复程序将在 2027 年初 Linux 内核 7.5 稳定发布后广泛使用。"
-    },
-    {
-      "id": "f6fa3bac2f28c0ab1a31d8bbff7e63e3d5f702bc",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "The Information",
-      "title": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
-      "url": "https://www.theinformation.com/newsletters/ai-agenda/openais-ada-probably-great-example-loop-transformers",
-      "published_at": "2026-12-22T15:01:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "OpenAI’s Monday announcement of a program allowing select customers to pay to access its most advanced model, GPT-Ada, is a harbinger of future releases of frontier AI. The model itself is probably the best example of the power of so-called loop transformers, a technique pioneered by Google that OpenAI has been trying to harness to squeeze more... OpenAI’s Monday announcement of a program allowing select customers to pay to access its most...",
+      "id": "7dd3927babc67ebb094570ee53959be639a05024",
+      "site_id": "xapi",
+      "site_name": "X API",
+      "source": "@SemiAnalysis_",
+      "title": "Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x. Right now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $…",
+      "url": "https://x.com/SemiAnalysis_/status/2135903620822401129",
+      "published_at": "2026-12-24T01:01:21Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
       "ai_is_related": true,
       "ai_score": 0.75,
-      "ai_label": "ai_product_update",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [
-        "openai",
-        "transformer"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai"
-      ],
-      "personal_interest_signals": [
-        "ai",
-        "gpt",
-        "openai"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
-      "title_en": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
-      "title_zh": "为什么 OpenAI 的 Ada 可能是循环变压器的一个很好的例子",
-      "title_bilingual": "为什么 OpenAI 的 Ada 可能是循环变压器的一个很好的例子 / Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
-      "summary_zh": "OpenAI 周一宣布了一项计划，允许特定客户付费访问其最先进的模型 GPT-Ada，这是前沿人工智能未来版本的预兆。该模型本身可能是所谓的循环变压器威力的最好例子，这项技术由 Google 首创，OpenAI 一直试图利用它来榨取更多……OpenAI 周一宣布了一项计划，允许特定客户付费访问其最……"
-    },
-    {
-      "id": "4b9973b586f412ee6d214977af9f51bbb2e26634",
-      "site_id": "xapi",
-      "site_name": "X API",
-      "source": "@SemiAnalysis_",
-      "title": "Running coding agents on Windows? Use WSL2 and keep the repo on WSL's own disk. We replayed 112 recorded agent sessions (~5,600 commands) on one dual-boot laptop: Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s…",
-      "url": "https://x.com/SemiAnalysis_/status/2135561226306392081",
-      "published_at": "2026-12-23T02:20:47Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T03:16:32.680074Z",
-      "ai_is_related": false,
-      "ai_score": 0.47,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "advanced",
-      "source_tier_label": "高级源",
-      "source_tier_rank": 4,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "pc"
-      ],
-      "personal_interest_signals": [
-        "laptop",
-        "windows"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Running coding agents on Windows? Use WSL2 and keep the repo on WSL's own disk. We replayed 112 recorded agent sessions (~5,600 commands) on one dual-boot laptop: Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s…",
-      "title_en": "Running coding agents on Windows? Use WSL2 and keep the repo on WSL's own disk. We replayed 112 recorded agent sessions (~5,600 commands) on one dual-boot laptop: Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s…",
-      "title_zh": "在 Windows 上运行编码代理？使用 WSL2 并将存储库保留在 WSL 自己的磁盘上。我们在一台双启动笔记本电脑上重播了 112 个记录的代理会话（约 5,600 个命令）：Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s...",
-      "title_bilingual": "在 Windows 上运行编码代理？使用 WSL2 并将存储库保留在 WSL 自己的磁盘上。我们在一台双启动笔记本电脑上重播了 112 个记录的代理会话（约 5,600 个命令）：Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s... / Running coding agents on Windows? Use WSL2 and keep the repo on WSL's own disk. We replayed 112 recorded agent sessions (~5,600 commands) on one dual-boot laptop: Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s…"
-    },
-    {
-      "id": "520093e932c9879f2e464d4ae03621b6b0cc5d1c",
-      "site_id": "xapi",
-      "site_name": "X API",
-      "source": "@SemiAnalysis_",
-      "title": "GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%. Thanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵 https://t.co/cvDd78WfVn",
-      "url": "https://x.com/SemiAnalysis_/status/2135425325416726596",
-      "published_at": "2026-12-22T17:20:46Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T03:16:32.680074Z",
-      "ai_is_related": true,
-      "ai_score": 0.71,
       "ai_label": "model_release",
       "ai_relevance_reason": "matched_ai_signal",
       "ai_signals": [
-        "gpt"
+        "anthropic",
+        "claude"
       ],
       "ai_noise": [],
       "source_tier": "advanced",
@@ -1058,18 +1229,314 @@
         "ai"
       ],
       "personal_interest_signals": [
-        "gpt"
+        "anthropic",
+        "claude"
       ],
       "personal_interest_excluded_topics": [],
       "personal_interest_reason": "matched_interest",
-      "title_original": "GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%. Thanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵 https://t.co/cvDd78WfVn",
-      "title_en": "GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%. Thanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵 https://t.co/cvDd78WfVn",
-      "title_zh": "GPT-6.2 Cyber​​ 在 GDPx Cyber​​security 上得分为 64.8%，是我们测试过的所有模型中最高的。 GPT-6 Cyber​​ 保持着 57.4% 的记录。感谢@arithmeticlabs1 的网络安全任务。 (1/3)🧵 https://t.co/cvDd78WfVn",
-      "title_bilingual": "GPT-6.2 Cyber​​ 在 GDPx Cyber​​security 上得分为 64.8%，是我们测试过的所有模型中最高的。 GPT-6 Cyber​​ 保持着 57.4% 的记录。感谢@arithmeticlabs1 的网络安全任务。 (1/3)🧵 https://t.co/cvDd78WfVn / GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%. Thanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵 https://t.co/cvDd78WfVn"
+      "title_original": "Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x. Right now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $…",
+      "title_en": "Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x. Right now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $…",
+      "title_zh": "Anthropic 表示，截至 1 月 3 日，Claude 使用率“高达 2 倍”。我们在 Pro、Max 和 Ultra 上进行了测量，结果是整整 2 倍。目前，Claude Ultra 的 Opus 5.6 每月使用限额为 22,926 美元（按 API 价格计算），是 115 倍……",
+      "title_bilingual": "Anthropic 表示，截至 1 月 3 日，Claude 使用率“高达 2 倍”。我们在 Pro、Max 和 Ultra 上进行了测量，结果是整整 2 倍。目前，Claude Ultra 的 Opus 5.6 每月使用限额为 22,926 美元（按 API 价格计算），是 115 倍…… / Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x. Right now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $…"
+    },
+    {
+      "id": "09b70f6c62642c28e1d1ffa919f47e1f86ee6260",
+      "site_id": "xapi",
+      "site_name": "X API",
+      "source": "@SemiAnalysis_",
+      "title": "China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs. When we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers across 22 projects.…",
+      "url": "https://x.com/SemiAnalysis_/status/2135810408103448638",
+      "published_at": "2026-12-23T18:50:57Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "advanced",
+      "source_tier_label": "高级源",
+      "source_tier_rank": 4,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "datacenter"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs. When we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers across 22 projects.…",
+      "title_en": "China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs. When we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers across 22 projects.…",
+      "title_zh": "中国在高峰期将 3,000-4,000 名员工安置在一座 100-120 MW 的数据中心大楼中，是美国站点运行量的 3-5 倍。我们在内蒙古考察时，一个高新区有近3万名施工人员，22个项目……",
+      "title_bilingual": "中国在高峰期将 3,000-4,000 名员工安置在一座 100-120 MW 的数据中心大楼中，是美国站点运行量的 3-5 倍。我们在内蒙古考察时，一个高新区有近3万名施工人员，22个项目…… / China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs. When we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers across 22 projects.…"
     }
   ],
   "items_ai": [
     {
+      "id": "2d0b9da77eb9731d417a1e31ee7963d9c2e0faf1",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "TrendForce News",
+      "title": "[News] Intel Chief Lip-Bu Tan’s New VC Fund Secures $80M, Draws Microsoft and MediaTek CEOs as Backers",
+      "url": "https://www.trendforce.com/news/2026/12/24/news-intel-ceo-lip-bu-tans-new-vc-fund-reportedly-secures-over-80m-draws-microsoft-and-mediatek-ceos-as-backers",
+      "published_at": "2026-12-24T15:59:59Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc"
+      ],
+      "personal_interest_signals": [
+        "intel",
+        "mediatek"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "[News] Intel Chief Lip-Bu Tan’s New VC Fund Secures $80M, Draws Microsoft and MediaTek CEOs as Backers",
+      "title_en": "[News] Intel Chief Lip-Bu Tan’s New VC Fund Secures $80M, Draws Microsoft and MediaTek CEOs as Backers",
+      "title_zh": null,
+      "title_bilingual": "[News] Intel Chief Lip-Bu Tan’s New VC Fund Secures $80M, Draws Microsoft and MediaTek CEOs as Backers"
+    },
+    {
+      "id": "b94977e17324826025715bdf57b76d122975e717",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "TrendForce News",
+      "title": "[News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push",
+      "url": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push",
+      "published_at": "2026-12-24T15:59:59Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "infra_compute",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "chip"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "pc",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "amd",
+        "hbm",
+        "memory",
+        "nvidia",
+        "sk hynix"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "[News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push",
+      "title_en": "[News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push",
+      "title_zh": null,
+      "title_bilingual": "[News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push"
+    },
+    {
+      "id": "bd6024696a997acbb8e8fef3370aab0fd63c0219",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "TrendForce News",
+      "title": "[News] SpaceX Reportedly Emerges as NVIDIA’s Top Customer, with $250B in Chip Spending Expected in 2027",
+      "url": "https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027",
+      "published_at": "2026-12-24T15:59:59Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "chip"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "nvidia"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "[News] SpaceX Reportedly Emerges as NVIDIA’s Top Customer, with $250B in Chip Spending Expected in 2027",
+      "title_en": "[News] SpaceX Reportedly Emerges as NVIDIA’s Top Customer, with $250B in Chip Spending Expected in 2027",
+      "title_zh": "[新闻] 据报道 SpaceX 成为 NVIDIA 最大客户，预计 2027 年芯片支出将达到 250B 美元",
+      "title_bilingual": "[新闻] 据报道 SpaceX 成为 NVIDIA 最大客户，预计 2027 年芯片支出将达到 250B 美元 / [News] SpaceX Reportedly Emerges as NVIDIA’s Top Customer, with $250B in Chip Spending Expected in 2027"
+    },
+    {
+      "id": "b55479bd1b85c1a9b8ee89e9e365a432d79e6d70",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
+      "published_at": "2026-12-23T20:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "YouTuber Morph streams GTA 6 from an Xbox Series X to a Clearblue pregnancy test fitted with a 160 x 80 screen.",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc"
+      ],
+      "personal_interest_signals": [
+        "pc"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "title_en": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "title_zh": null,
+      "title_bilingual": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "summary_zh": "YouTuber Morph 将 GTA 6 从 Xbox Series X 传输到配备 160 x 80 屏幕的 Clearblue 妊娠测试仪。"
+    },
+    {
+      "id": "2aff376bc631a11ba0ed9c1af884b8d6fd4db9df",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "published_at": "2026-12-23T17:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "nvidia",
+        "windows"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "title_en": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "title_zh": null,
+      "title_bilingual": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "summary_zh": "据报道，Nvidia 应用程序覆盖层中的一个错误导致它在单个屏幕截图后重新索引用户的整个捕获图库。"
+    },
+    {
+      "id": "0d3ff6d244c609fc8076931d5541e3cbed0e652e",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+      "published_at": "2026-12-23T16:40:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "chip"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "nvidia"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "title_en": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "title_zh": "2023 年至 2026 年，中国企业签署了价值超过 5.12 亿美元的受限 Nvidia 芯片协议",
+      "title_bilingual": "2023 年至 2026 年，中国企业签署了价值超过 5.12 亿美元的受限 Nvidia 芯片协议 / Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "summary_zh": "对公开文件的调查显示，中国企业在 2023 年至 2026 年期间订购了价值数百万美元的 Nvidia AI 芯片。"
+    },
+    {
+      "id": "e0f2ade3189ee8d4f122c2774471a2a052829606",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+      "published_at": "2026-12-23T16:20:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.",
+      "ai_is_related": true,
+      "ai_score": 0.67,
+      "ai_label": "ai_general",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "data center"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "title_en": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "title_zh": "电网瓶颈已经导致中国在内蒙古的 34 吉瓦人工智能数据中心建设放缓",
+      "title_bilingual": "电网瓶颈已经导致中国在内蒙古的 34 吉瓦人工智能数据中心建设放缓 / Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "summary_zh": "内蒙古拥有丰富的发电能力，但当地的配电基础设施扩张速度不够快，无法满足新数据中心的需求。"
+    },
+    {
       "id": "e70c30602899a2dccb8a1e0a3bd71a340aeefb18",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -1078,7 +1545,7 @@
       "url": "https://www.trendforce.com/news/2026/12/23/deep-dive-match-act-puts-chinas-duv-access-in-focus-how-well-stocked-are-cxmt-and-ymtc",
       "published_at": "2026-12-23T15:59:59Z",
       "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
       "summary": "",
       "ai_is_related": false,
       "ai_score": 0.15,
@@ -1184,7 +1651,7 @@
       "url": "https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks",
       "published_at": "2026-12-23T15:59:59Z",
       "first_seen_at": "2026-12-23T14:48:35.756869Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
       "summary": "",
       "ai_is_related": true,
       "ai_score": 0.67,
@@ -1212,6 +1679,123 @@
       "title_en": "[News] Samsung, Broadcom Reportedly Advance Panel-Level Packaging for AI XPUs with 12 HBM Stacks",
       "title_zh": "[新闻] 据报道，三星、博通通过 12 个 HBM 堆栈推进 AI XPU 的面板级封装",
       "title_bilingual": "[新闻] 据报道，三星、博通通过 12 个 HBM 堆栈推进 AI XPU 的面板级封装 / [News] Samsung, Broadcom Reportedly Advance Panel-Level Packaging for AI XPUs with 12 HBM Stacks"
+    },
+    {
+      "id": "a5c6e50959e8621cefe96d456887b0dbe9c7aa0c",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+      "published_at": "2026-12-23T15:51:50Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Endor Labs researcher Peyton Kennedy found that Odysseus, the self-hosted AI harness and workspace created by PewDiePie, is vulnerable to malicious prompt injection through RSS headlines and URLs, CalDAV invites and MCP calendar output, plus users' personal notes and tasks. The critical flaw is patched in the latest Odysseus developer build, but a stable release containing the patch is not available at this time.",
+      "ai_is_related": true,
+      "ai_score": 0.71,
+      "ai_label": "agent_workflow",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "prompt"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai"
+      ],
+      "personal_interest_signals": [
+        "agent",
+        "ai",
+        "ai agent"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+      "title_en": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+      "title_zh": "PewDiePie 的“未经审查”Odysseus AI 代理遭遇严重的提示注入缺陷",
+      "title_bilingual": "PewDiePie 的“未经审查”Odysseus AI 代理遭遇严重的提示注入缺陷 / PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+      "summary_zh": "Endor Labs 研究员 Peyton Kennedy 发现，由 PewDiePie 创建的自托管 AI 工具和工作区 Odysseus 很容易通过 RSS 标题和 URL、CalDAV 邀请和 MCP 日历输出以及用户的个人笔记和任务受到恶意提示注入。该关键缺陷已在最新的 Odysseus 开发人员版本中修复，但目前还没有包含该补丁的稳定版本。"
+    },
+    {
+      "id": "938e32240feaf4bb35c2802b830162944699b42f",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "published_at": "2026-12-23T15:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+      "ai_is_related": true,
+      "ai_score": 0.76,
+      "ai_label": "agent_workflow",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "chip",
+        "cuda",
+        "gpu"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "nvidia"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "title_en": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "title_zh": null,
+      "title_bilingual": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "summary_zh": "定制芯片的激增将如何影响人工智能和高性能计算市场的未来？我们还探讨了专用 GPU 的未来。"
+    },
+    {
+      "id": "ce1924edd8557802e7d3af3dfaba6b66aaf3af67",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+      "published_at": "2026-12-23T14:30:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "gpu"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc"
+      ],
+      "personal_interest_signals": [
+        "amd"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "title_en": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "title_zh": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级",
+      "title_bilingual": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级 / Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "summary_zh": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级"
     },
     {
       "id": "0b284f210b5f6e6a4e50d36711cf486a9ff81229",
@@ -1249,6 +1833,46 @@
       "title_zh": null,
       "title_bilingual": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
       "summary_zh": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级"
+    },
+    {
+      "id": "46390353466591beacee0d552993b80a0b7c2b2e",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+      "published_at": "2026-12-23T14:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026. This is on top of Samsung's profit-sharing program that union members approved in May. Employees in Samsung's device division were allocated a 25% performance bonus for H2, highlighting the wage disparity that the AI boom has created within leading manufacturers.",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "semiconductor"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "samsung",
+        "semiconductor"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "title_en": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "title_zh": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金",
+      "title_bilingual": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金 / Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "summary_zh": "三星电子将在 2026 年下半年向半导体工人支付高达基本工资 100% 的绩效奖金。这是在工会成员 5 月份批准的三星利润分享计划的基础上进行的。三星设备部门的员工在下半年获得了 25% 的绩效奖金，凸显了人工智能热潮在领先制造商内部造成的工资差距。"
     },
     {
       "id": "e1dfe010442c7c9ba86d5290a2f769be5dd218d7",
@@ -1292,6 +1916,45 @@
       "summary_zh": "三星电子将在 2026 年下半年向半导体工人支付高达基本工资 100% 的绩效奖金。这是在工会成员 5 月份批准的三星利润分享计划的基础上进行的。三星设备部门的员工在下半年获得了 25% 的绩效奖金，凸显了人工智能热潮在领先制造商内部造成的工资差距。"
     },
     {
+      "id": "6e9c77e8a12286088c73f70ed569c838d0197f05",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+      "published_at": "2026-12-23T13:30:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is aligned with Chinese state interests.",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "agent_workflow",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "chip"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "semiconductor"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+      "title_en": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+      "title_zh": null,
+      "title_bilingual": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+      "summary_zh": "身份和访问管理公司 Okta 发现了一种针对半导体公司和美国政府机构的代理人工智能驱动攻击的新模式，该攻击来自一个它认为符合中国国家利益的组织。"
+    },
+    {
       "id": "6c04687b7677804ddb112d8becf910f1ac4e68ea",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -1329,6 +1992,44 @@
       "title_zh": null,
       "title_bilingual": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US  — ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions",
       "summary_zh": "身份和访问管理公司 Okta 发现了一种针对半导体公司和美国政府机构的代理人工智能驱动攻击的新模式，该攻击来自一个它认为符合中国国家利益的组织。"
+    },
+    {
+      "id": "105ef39613949c3a52abe07355f5820e5ef5b94c",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+      "published_at": "2026-12-23T13:18:13Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: installing SteamOS on an Nvidia machine is an awkward and not entirely straightforward process.",
+      "ai_is_related": false,
+      "ai_score": 0.23,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [
+        "gpu"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "gpu",
+        "nvidia"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "title_en": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "title_zh": "最新的 SteamOS 预览版使 Nvidia GPU 终于可以使用了",
+      "title_bilingual": "最新的 SteamOS 预览版使 Nvidia GPU 终于可以使用了 / Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "summary_zh": "Valve 将 SteamOS 3.10.2 称为“一个小更新”，但 Reddit 用户表示，它解锁了近乎稳定的 Nvidia GPU 支持，并且不需要任何破解方法。这是朝着 Valve 今年早些时候承诺的开箱即用的绿色团队支持迈出的有意义的一步。只有一个问题：在 Nvidia 机器上安装 SteamOS 是一个尴尬且不完全简单的过程。"
     },
     {
       "id": "9e581a954aec8b423029068f994f6e5bedaa3145",
@@ -1369,6 +2070,43 @@
       "summary_zh": "Valve 将 SteamOS 3.10.2 称为“一个小更新”，但 Reddit 用户表示，它解锁了近乎稳定的 Nvidia GPU 支持，并且不需要任何破解方法。这是朝着 Valve 今年早些时候承诺的开箱即用的绿色团队支持迈出的有意义的一步。只有一个问题：在 Nvidia 机器上安装 SteamOS 是一个尴尬且不完全简单的过程。"
     },
     {
+      "id": "a3d40f229e71ce03fa36da455950daeae8ede090",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+      "published_at": "2026-12-23T13:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Kioxia won JAXA funding to develop SSD firmware that uses high temperatures in low-Earth orbit to restore worn flash memory.",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "kioxia",
+        "memory",
+        "ssd"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+      "title_en": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+      "title_zh": "Kioxia 正在教授现成 SSD 在轨道上在高达 150°C 的温度下进行自我修复",
+      "title_bilingual": "Kioxia 正在教授现成 SSD 在轨道上在高达 150°C 的温度下进行自我修复 / Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+      "summary_zh": "Kioxia 赢得了 JAXA 的资助，用于开发 SSD 固件，该固件利用近地轨道的高温来恢复磨损的闪存。"
+    },
+    {
       "id": "3bfc5c9f52b1b0ef9497687a5acb874c24f3da65",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -1404,6 +2142,43 @@
       "title_zh": null,
       "title_bilingual": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit — Japan-backed project targets orbiting data centers and cosmic ray resilience",
       "summary_zh": "Kioxia 赢得了 JAXA 的资助，用于开发 SSD 固件，该固件利用近地轨道的高温来恢复磨损的闪存。"
+    },
+    {
+      "id": "85fe82dae351f87f5ae33f9e5cc7f01c0c1fe2db",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Save $456 on a new PC build with 32GB of memory with this bundle",
+      "url": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
+      "published_at": "2026-12-23T12:50:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Best Buy bundle gets you started on a powerful new gaming PC for $849",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "memory",
+        "pc"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Save $456 on a new PC build with 32GB of memory with this bundle",
+      "title_en": "Save $456 on a new PC build with 32GB of memory with this bundle",
+      "title_zh": "使用此捆绑包购买配备 32GB 内存的新电脑可节省 456 美元",
+      "title_bilingual": "使用此捆绑包购买配备 32GB 内存的新电脑可节省 456 美元 / Save $456 on a new PC build with 32GB of memory with this bundle",
+      "summary_zh": "Best Buy 捆绑包让您以 849 美元的价格开始购买功能强大的新型游戏电脑"
     },
     {
       "id": "c8d366fa589ef2e7a1db5006668450b14d44e92b",
@@ -1443,6 +2218,46 @@
       "title_zh": null,
       "title_bilingual": "Save $456 on a new PC build with 32GB of memory with this bundle — DDR5-6000 RAM, AMD Ryzen 7 9800X3D and MSI MAG B850 Tomahawk for $849",
       "summary_zh": "Best Buy 捆绑包让您以 849 美元的价格开始购买功能强大的新型游戏电脑"
+    },
+    {
+      "id": "856b77ab274f933212763f808f41359297e8b90d",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "published_at": "2026-12-23T12:30:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai",
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "ai",
+        "dram",
+        "nand",
+        "semiconductor",
+        "server"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "title_en": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "title_zh": "集邦咨询预测 2027 年 NAND 闪存将出现轻微供过于求，DRAM 供应将有所改善",
+      "title_bilingual": "集邦咨询预测 2027 年 NAND 闪存将出现轻微供过于求，DRAM 供应将有所改善 / TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "summary_zh": "半导体分析公司 TrendForce 表示，美国工业和安全局对中国人工智能实验室远程访问美国加速器的打击将导致服务器需求下降，可能会降低 2027 年 DRAM 和 NAND 的定价。"
     },
     {
       "id": "55e7af826a1277df27ec34d8a41eeaa4a2d2bac5",
@@ -1489,6 +2304,41 @@
       "summary_zh": "半导体分析公司 TrendForce 表示，美国工业和安全局对中国人工智能实验室远程访问美国加速器的打击将导致服务器需求下降，可能会降低 2027 年 DRAM 和 NAND 的定价。"
     },
     {
+      "id": "ceaa9bf20baf80497233b0beb40054aac57efbf3",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
+      "published_at": "2026-12-23T11:30:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. Team Buddies is the latest example.",
+      "ai_is_related": true,
+      "ai_score": 0.67,
+      "ai_label": "ai_general",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "ai"
+      ],
+      "personal_interest_signals": [
+        "ai"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+      "title_en": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+      "title_zh": "Rogue 开发者出售未经许可的 PS1 经典游戏 AI-slop 重制版，“漏洞百出”",
+      "title_bilingual": "Rogue 开发者出售未经许可的 PS1 经典游戏 AI-slop 重制版，“漏洞百出” / Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+      "summary_zh": "Steam 游戏领域出现了一种新的骗局趋势，狡猾的开发者会在没有权利的情况下发布经典视频游戏的重制版或重启版。 Team Buddies 是最新的例子。"
+    },
+    {
       "id": "44ad1a1f9c945bfd92a49fe9d59cec4bc49f31a9",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -1522,6 +2372,43 @@
       "title_zh": null,
       "title_bilingual": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
       "summary_zh": "Steam 游戏领域出现了一种新的骗局趋势，狡猾的开发者会在没有权利的情况下发布经典视频游戏的重制版或重启版。 Team Buddies 是最新的例子。"
+    },
+    {
+      "id": "5d819ebbb96a25883a2f6a7beca4fbdd6997f6aa",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Tom's Hardware",
+      "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+      "published_at": "2026-12-23T11:00:00Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "summary": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
+      "ai_is_related": true,
+      "ai_score": 0.71,
+      "ai_label": "model_release",
+      "ai_relevance_reason": "matched_ai_signal",
+      "ai_signals": [
+        "gpt"
+      ],
+      "ai_noise": [],
+      "source_tier": "user_opml",
+      "source_tier_label": "RSS/OPML",
+      "source_tier_rank": 3,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "pc"
+      ],
+      "personal_interest_signals": [
+        "audio"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "ChatGPT Astra decodes handwriting from audio recording of a person writing",
+      "title_en": "ChatGPT Astra decodes handwriting from audio recording of a person writing",
+      "title_zh": "ChatGPT Astra 从一个人书写的录音中解码手写内容",
+      "title_bilingual": "ChatGPT Astra 从一个人书写的录音中解码手写内容 / ChatGPT Astra decodes handwriting from audio recording of a person writing",
+      "summary_zh": "虽然 65% 听起来很低，但仅通过听笔触就能猜出某人写了什么仍然是一项壮举。"
     },
     {
       "id": "18870b1c77b52cf2a39781cc465ea1044bff6bfa",
@@ -1561,533 +2448,22 @@
       "summary_zh": "虽然 65% 听起来很低，但仅通过听笔触就能猜出某人写了什么仍然是一项壮举。"
     },
     {
-      "id": "66ec8fc4f277b8b47971de65bed27429462374bb",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "The Information",
-      "title": "Jensen Huang Sticks to Unconventional Idea of Succession Planning",
-      "url": "https://www.theinformation.com/newsletters/the-briefing/jensen-huang-sticks-unconventional-idea-succession-planning",
-      "published_at": "2026-12-23T01:01:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "If Nvidia CEO Jensen Huang has learned anything from the events of the past few weeks, it didn’t include how to handle succession planning. As he made clear on a podcast interview with friendly venture capitalists Sarah Guo and Gavin Baker published on Tuesday, Huang thinks succession planning means “creating the conditions” (a phrase he... If Nvidia CEO Jensen Huang has learned anything from the events of the past few weeks, it didn’t...",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "nvidia"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Jensen Huang Sticks to Unconventional Idea of Succession Planning",
-      "title_en": "Jensen Huang Sticks to Unconventional Idea of Succession Planning",
-      "title_zh": "黄仁勋坚持非常规的继任计划理念",
-      "title_bilingual": "黄仁勋坚持非常规的继任计划理念 / Jensen Huang Sticks to Unconventional Idea of Succession Planning",
-      "summary_zh": "如果说英伟达首席执行官黄仁勋从过去几周的事件中学到了什么，那就不包括如何处理继任计划。正如黄仁勋在周二发表的对友好的风险投资家莎拉·郭和加文·贝克的播客采访中明确表示的那样，他认为继任计划意味着“创造条件”（他的这句话……如果说英伟达首席执行官黄仁勋从过去几周的事件中学到了什么的话，那它并没有……）"
-    },
-    {
-      "id": "1d60a8e1c3916ad6dec80424c2d4ea892aa1b692",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "The Information",
-      "title": "Salesforce AI Toll Could Be a Gift to Database Providers",
-      "url": "https://www.theinformation.com/newsletters/applied-ai/salesforce-ai-toll-gift-database-providers",
-      "published_at": "2026-12-22T22:39:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Salesforce, Workday or ServiceNow are still growing, and few large customers are ripping out their apps. But as each of them deals with SaaSpocalypse-esque threats, database providers are picking up some of the AI-related revenues those software companies want.One example is ClickHouse, whose database analyzes large volumes of data. The... Salesforce, Workday or ServiceNow are still growing, and few large customers are ripping out...",
-      "ai_is_related": true,
-      "ai_score": 0.67,
-      "ai_label": "ai_general",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai"
-      ],
-      "personal_interest_signals": [
-        "ai"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Salesforce AI Toll Could Be a Gift to Database Providers",
-      "title_en": "Salesforce AI Toll Could Be a Gift to Database Providers",
-      "title_zh": "Salesforce AI 收费可能是送给数据库提供商的礼物",
-      "title_bilingual": "Salesforce AI 收费可能是送给数据库提供商的礼物 / Salesforce AI Toll Could Be a Gift to Database Providers",
-      "summary_zh": "Salesforce、Workday 或 ServiceNow 仍在增长，很少有大客户会放弃他们的应用程序。但随着它们各自应对 SaaS 末日般的威胁，数据库提供商正在获取这些软件公司想要的一些与人工智能相关的收入。ClickHouse 就是一个例子，它的数据库分析大量数据。 Salesforce、Workday 或 ServiceNow 仍在增长，很少有大客户会退出……"
-    },
-    {
-      "id": "91d4c3e5fa403d6b446c2a78048bb732947761a8",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Tom's Hardware",
-      "title": "Longsys fights memory shortages with new LPDIMM form factor",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
-      "published_at": "2026-12-22T17:20:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Longsys just launched its LPDIMM, LPDDR5/5x on a replaceable SODIMM stick, combining the convenience of SODIMM with the performance of low-power memory.",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "memory"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Longsys fights memory shortages with new LPDIMM form factor",
-      "title_en": "Longsys fights memory shortages with new LPDIMM form factor",
-      "title_zh": "江波龙通过新的 LPDIMM 外形解决内存短缺问题",
-      "title_bilingual": "江波龙通过新的 LPDIMM 外形解决内存短缺问题 / Longsys fights memory shortages with new LPDIMM form factor",
-      "summary_zh": "江波龙刚刚推出了可更换 SODIMM 棒上的 LPDDR5/5x LPDIMM，将 SODIMM 的便利性与低功耗内存的性能结合在一起。"
-    },
-    {
-      "id": "14c9a740e010d8b1efd9b891697deab021028a7e",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Tom's Hardware",
-      "title": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
-      "url": "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review",
-      "published_at": "2026-12-22T17:00:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Tuned EXPO ULL sub-timings make the G.Skill Flare X5X DDR5-6000 C36 one of the fastest memory kits on the Ryzen platform.",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "pc",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "memory",
-        "ryzen"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
-      "title_en": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
-      "title_zh": "G.Skill Flare X5X DDR5-6000 C36 2x16GB评测：安静的外观，强大的EXPO ULL性能",
-      "title_bilingual": "G.Skill Flare X5X DDR5-6000 C36 2x16GB评测：安静的外观，强大的EXPO ULL性能 / G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
-      "summary_zh": "经过调整的 EXPO ULL 子时序使 G.Skill Flare X5X DDR5-6000 C36 成为 Ryzen 平台上最快的内存套件之一。"
-    },
-    {
-      "id": "55e85748ab9beef88757e3a27b963088e21eafaf",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Tom's Hardware",
-      "title": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
-      "published_at": "2026-12-22T16:46:09Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "The browser attack uses JavaScript to observe and identify delay patterns in GPU task completion. A machine learning model then correlates these patterns with specific websites, or even specific YouTube videos, that are open in the victim's browser. GPUScope is incredibly accurate in controlled tests, but real-world factors significantly reduce its accuracy, meaning there's little threat at this time.",
-      "ai_is_related": false,
-      "ai_score": 0.23,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [
-        "gpu"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "gpu",
-        "machine learning"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-      "title_en": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-      "title_zh": "新的“GPUScope”漏洞利用 GPU 活动跨 Chrome 和 Firefox 选项卡进行监视",
-      "title_bilingual": "新的“GPUScope”漏洞利用 GPU 活动跨 Chrome 和 Firefox 选项卡进行监视 / New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-      "summary_zh": "浏览器攻击使用 JavaScript 来观察和识别 GPU 任务完成中的延迟模式。然后，机器学习模型将这些模式与受害者浏览器中打开的特定网站甚至特定 YouTube 视频相关联。 GPUScope 在受控测试中非常准确，但现实世界的因素显着降低了其准确性，这意味着目前几乎没有威胁。"
-    },
-    {
-      "id": "87a55d77f7fb757baa3a1c919a2ff2fbb1a2a2da",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "The Information",
-      "title": "Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
-      "url": "https://www.theinformation.com/articles/debate-spacex-credit-ratings-shows-complexity-chip-financing",
-      "published_at": "2026-12-22T16:42:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Wall Street has been getting creative in putting together complex megafinancings to purchase the chips used by major AI companies. And these unprecedented deals have investors and credit analysts working hard to understand who’s most at risk of losing money in a worst-case scenario. It turns out the answer isn’t clear-cut. When Apollo and... Wall Street has been getting creative in putting together complex megafinancings to purchase the...",
-      "ai_is_related": false,
-      "ai_score": 0.23,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [
-        "chip"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai"
-      ],
-      "personal_interest_signals": [
-        "ai"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
-      "title_en": "Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
-      "title_zh": "关于 SpaceX 信用评级的争论显示了芯片融资的复杂性",
-      "title_bilingual": "关于 SpaceX 信用评级的争论显示了芯片融资的复杂性 / Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
-      "summary_zh": "华尔街一直在创造性地整合复杂的巨额融资来购买主要人工智能公司使用的芯片。这些前所未有的交易让投资者和信贷分析师努力了解在最坏的情况下谁最有可能亏损。事实证明答案并不明确。当阿波罗和......华尔街一直在创造性地整合复杂的巨额融资来购买......"
-    },
-    {
-      "id": "6952bcc50ea989a6d2ec93c1bdf9dd6556e4450f",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] China’s AI Data Center Boom Hits Snags as Over 60% of AI Compute Reportedly Sits Idle",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-chinas-ai-data-center-boom-hits-snags-as-over-60-of-ai-compute-reportedly-sits-idle",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T03:51:20.966890Z",
-      "last_seen_at": "2026-12-22T03:51:20.966890Z",
-      "summary": "",
-      "ai_is_related": true,
-      "ai_score": 0.67,
-      "ai_label": "ai_general",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "ai",
-        "data center"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] China’s AI Data Center Boom Hits Snags as Over 60% of AI Compute Reportedly Sits Idle",
-      "title_en": "[News] China’s AI Data Center Boom Hits Snags as Over 60% of AI Compute Reportedly Sits Idle",
-      "title_zh": "[新闻] 中国人工智能数据中心繁荣遭遇阻碍，据报道超过 60% 的人工智能计算闲置",
-      "title_bilingual": "[新闻] 中国人工智能数据中心繁荣遭遇阻碍，据报道超过 60% 的人工智能计算闲置 / [News] China’s AI Data Center Boom Hits Snags as Over 60% of AI Compute Reportedly Sits Idle"
-    },
-    {
-      "id": "8ab3434dc3b0f05c3b6b884e96615df777a5db2f",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point?",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-hbm-profit-share-at-samsung-and-sk-hynix-reportedly-to-fall-below-10-in-2026-will-2027-mark-a-turning-point",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T03:51:20.966890Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "hbm",
-        "samsung",
-        "sk hynix"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point?",
-      "title_en": "[News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point?",
-      "title_zh": "【新闻】三星、SK海力士2026年HBM利润占比传将跌破10%：2027年会是拐点吗？",
-      "title_bilingual": "【新闻】三星、SK海力士2026年HBM利润占比传将跌破10%：2027年会是拐点吗？ / [News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point?"
-    },
-    {
-      "id": "f36f45c904b4d9be17af0ee8a92af2addfb9a3f5",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T14:55:51.205399Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "infra_compute",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [
-        "chip"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai",
-        "pc",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "ai",
-        "intel",
-        "nvidia"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions",
-      "title_en": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions",
-      "title_zh": null,
-      "title_bilingual": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions"
-    },
-    {
-      "id": "aa85f5c91f6b200c0e1da5a2e85cbaf8d1b6fe0d",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] Samsung’s 2nm Exynos 2700 Retains LPDDR5X, Cuts Thermal Resistance by Up to 20% via SbS Packaging",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-samsungs-2nm-exynos-2700-retains-lpddr5x-cuts-thermal-resistance-by-up-to-20-via-sbs-packaging",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T14:55:51.205399Z",
-      "last_seen_at": "2026-12-23T03:16:32.680074Z",
-      "summary": "",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "samsung"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] Samsung’s 2nm Exynos 2700 Retains LPDDR5X, Cuts Thermal Resistance by Up to 20% via SbS Packaging",
-      "title_en": "[News] Samsung’s 2nm Exynos 2700 Retains LPDDR5X, Cuts Thermal Resistance by Up to 20% via SbS Packaging",
-      "title_zh": "【新闻】三星2nm Exynos 2700保留LPDDR5X，通过SbS封装热阻降低高达20%",
-      "title_bilingual": "【新闻】三星2nm Exynos 2700保留LPDDR5X，通过SbS封装热阻降低高达20% / [News] Samsung’s 2nm Exynos 2700 Retains LPDDR5X, Cuts Thermal Resistance by Up to 20% via SbS Packaging"
-    },
-    {
-      "id": "4fcc5ac5e8118b72b91fdd93565bd97803908b38",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "TrendForce News",
-      "title": "[News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts",
-      "published_at": "2026-12-22T15:59:59Z",
-      "first_seen_at": "2026-12-22T03:51:20.966890Z",
-      "last_seen_at": "2026-12-22T14:55:51.205399Z",
-      "summary": "",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "infra_compute",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [
-        "chip"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai",
-        "server_industry"
-      ],
-      "personal_interest_signals": [
-        "ai",
-        "foundry",
-        "server"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "[News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts",
-      "title_en": "[News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts",
-      "title_zh": "【新闻】美国众议院通过芯片出口法案，台湾ASIC、AI服务器及代工订单面临潜在转变",
-      "title_bilingual": "【新闻】美国众议院通过芯片出口法案，台湾ASIC、AI服务器及代工订单面临潜在转变 / [News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts"
-    },
-    {
-      "id": "bf11e5bb64eb90961243a26030dbeeab332a62fb",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Tom's Hardware",
-      "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
-      "published_at": "2026-12-22T15:40:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted workflows are changing Linux development, will be widely available after Linux kernel 7.5's stable release in early 2027.",
-      "ai_is_related": false,
-      "ai_score": 0.15,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai"
-      ],
-      "personal_interest_signals": [
-        "ai"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "title_en": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "title_zh": "Linux 7.5 使廉价 USB 闪存驱动器的速度提高了 3 倍",
-      "title_bilingual": "Linux 7.5 使廉价 USB 闪存驱动器的速度提高了 3 倍 / Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "summary_zh": "Linux 7.5 的新内核补丁解决了一个持续多年的问题，即安装 FAT32 的 USB 3.0 闪存驱动器的写入速度可能会减半。该修复程序为了解人工智能辅助工作流程如何改变 Linux 开发提供了一个窗口，该修复程序将在 2027 年初 Linux 内核 7.5 稳定发布后广泛使用。"
-    },
-    {
-      "id": "f6fa3bac2f28c0ab1a31d8bbff7e63e3d5f702bc",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "The Information",
-      "title": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
-      "url": "https://www.theinformation.com/newsletters/ai-agenda/openais-ada-probably-great-example-loop-transformers",
-      "published_at": "2026-12-22T15:01:00Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T14:48:35.756869Z",
-      "summary": "OpenAI’s Monday announcement of a program allowing select customers to pay to access its most advanced model, GPT-Ada, is a harbinger of future releases of frontier AI. The model itself is probably the best example of the power of so-called loop transformers, a technique pioneered by Google that OpenAI has been trying to harness to squeeze more... OpenAI’s Monday announcement of a program allowing select customers to pay to access its most...",
+      "id": "7dd3927babc67ebb094570ee53959be639a05024",
+      "site_id": "xapi",
+      "site_name": "X API",
+      "source": "@SemiAnalysis_",
+      "title": "Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x. Right now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $…",
+      "url": "https://x.com/SemiAnalysis_/status/2135903620822401129",
+      "published_at": "2026-12-24T01:01:21Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
       "ai_is_related": true,
       "ai_score": 0.75,
-      "ai_label": "ai_product_update",
-      "ai_relevance_reason": "matched_ai_signal",
-      "ai_signals": [
-        "openai",
-        "transformer"
-      ],
-      "ai_noise": [],
-      "source_tier": "user_opml",
-      "source_tier_label": "RSS/OPML",
-      "source_tier_rank": 3,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "ai"
-      ],
-      "personal_interest_signals": [
-        "ai",
-        "gpt",
-        "openai"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
-      "title_en": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
-      "title_zh": "为什么 OpenAI 的 Ada 可能是循环变压器的一个很好的例子",
-      "title_bilingual": "为什么 OpenAI 的 Ada 可能是循环变压器的一个很好的例子 / Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
-      "summary_zh": "OpenAI 周一宣布了一项计划，允许特定客户付费访问其最先进的模型 GPT-Ada，这是前沿人工智能未来版本的预兆。该模型本身可能是所谓的循环变压器威力的最好例子，这项技术由 Google 首创，OpenAI 一直试图利用它来榨取更多……OpenAI 周一宣布了一项计划，允许特定客户付费访问其最……"
-    },
-    {
-      "id": "4b9973b586f412ee6d214977af9f51bbb2e26634",
-      "site_id": "xapi",
-      "site_name": "X API",
-      "source": "@SemiAnalysis_",
-      "title": "Running coding agents on Windows? Use WSL2 and keep the repo on WSL's own disk. We replayed 112 recorded agent sessions (~5,600 commands) on one dual-boot laptop: Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s…",
-      "url": "https://x.com/SemiAnalysis_/status/2135561226306392081",
-      "published_at": "2026-12-23T02:20:47Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T03:16:32.680074Z",
-      "ai_is_related": false,
-      "ai_score": 0.47,
-      "ai_label": "not_ai",
-      "ai_relevance_reason": "missing_meaningful_ai_signal",
-      "ai_signals": [],
-      "ai_noise": [],
-      "source_tier": "advanced",
-      "source_tier_label": "高级源",
-      "source_tier_rank": 4,
-      "personal_interest_match": true,
-      "personal_interest_categories": [
-        "pc"
-      ],
-      "personal_interest_signals": [
-        "laptop",
-        "windows"
-      ],
-      "personal_interest_excluded_topics": [],
-      "personal_interest_reason": "matched_interest",
-      "title_original": "Running coding agents on Windows? Use WSL2 and keep the repo on WSL's own disk. We replayed 112 recorded agent sessions (~5,600 commands) on one dual-boot laptop: Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s…",
-      "title_en": "Running coding agents on Windows? Use WSL2 and keep the repo on WSL's own disk. We replayed 112 recorded agent sessions (~5,600 commands) on one dual-boot laptop: Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s…",
-      "title_zh": "在 Windows 上运行编码代理？使用 WSL2 并将存储库保留在 WSL 自己的磁盘上。我们在一台双启动笔记本电脑上重播了 112 个记录的代理会话（约 5,600 个命令）：Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s...",
-      "title_bilingual": "在 Windows 上运行编码代理？使用 WSL2 并将存储库保留在 WSL 自己的磁盘上。我们在一台双启动笔记本电脑上重播了 112 个记录的代理会话（约 5,600 个命令）：Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s... / Running coding agents on Windows? Use WSL2 and keep the repo on WSL's own disk. We replayed 112 recorded agent sessions (~5,600 commands) on one dual-boot laptop: Linux 67 s WSL2 112 s Git Bash 507 s WSL on /mnt/c 940 s…"
-    },
-    {
-      "id": "520093e932c9879f2e464d4ae03621b6b0cc5d1c",
-      "site_id": "xapi",
-      "site_name": "X API",
-      "source": "@SemiAnalysis_",
-      "title": "GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%. Thanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵 https://t.co/cvDd78WfVn",
-      "url": "https://x.com/SemiAnalysis_/status/2135425325416726596",
-      "published_at": "2026-12-22T17:20:46Z",
-      "first_seen_at": "2026-12-23T03:16:32.680074Z",
-      "last_seen_at": "2026-12-23T03:16:32.680074Z",
-      "ai_is_related": true,
-      "ai_score": 0.71,
       "ai_label": "model_release",
       "ai_relevance_reason": "matched_ai_signal",
       "ai_signals": [
-        "gpt"
+        "anthropic",
+        "claude"
       ],
       "ai_noise": [],
       "source_tier": "advanced",
@@ -2098,14 +2474,48 @@
         "ai"
       ],
       "personal_interest_signals": [
-        "gpt"
+        "anthropic",
+        "claude"
       ],
       "personal_interest_excluded_topics": [],
       "personal_interest_reason": "matched_interest",
-      "title_original": "GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%. Thanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵 https://t.co/cvDd78WfVn",
-      "title_en": "GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%. Thanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵 https://t.co/cvDd78WfVn",
-      "title_zh": "GPT-6.2 Cyber​​ 在 GDPx Cyber​​security 上得分为 64.8%，是我们测试过的所有模型中最高的。 GPT-6 Cyber​​ 保持着 57.4% 的记录。感谢@arithmeticlabs1 的网络安全任务。 (1/3)🧵 https://t.co/cvDd78WfVn",
-      "title_bilingual": "GPT-6.2 Cyber​​ 在 GDPx Cyber​​security 上得分为 64.8%，是我们测试过的所有模型中最高的。 GPT-6 Cyber​​ 保持着 57.4% 的记录。感谢@arithmeticlabs1 的网络安全任务。 (1/3)🧵 https://t.co/cvDd78WfVn / GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%. Thanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵 https://t.co/cvDd78WfVn"
+      "title_original": "Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x. Right now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $…",
+      "title_en": "Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x. Right now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $…",
+      "title_zh": "Anthropic 表示，截至 1 月 3 日，Claude 使用率“高达 2 倍”。我们在 Pro、Max 和 Ultra 上进行了测量，结果是整整 2 倍。目前，Claude Ultra 的 Opus 5.6 每月使用限额为 22,926 美元（按 API 价格计算），是 115 倍……",
+      "title_bilingual": "Anthropic 表示，截至 1 月 3 日，Claude 使用率“高达 2 倍”。我们在 Pro、Max 和 Ultra 上进行了测量，结果是整整 2 倍。目前，Claude Ultra 的 Opus 5.6 每月使用限额为 22,926 美元（按 API 价格计算），是 115 倍…… / Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x. Right now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $…"
+    },
+    {
+      "id": "09b70f6c62642c28e1d1ffa919f47e1f86ee6260",
+      "site_id": "xapi",
+      "site_name": "X API",
+      "source": "@SemiAnalysis_",
+      "title": "China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs. When we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers across 22 projects.…",
+      "url": "https://x.com/SemiAnalysis_/status/2135810408103448638",
+      "published_at": "2026-12-23T18:50:57Z",
+      "first_seen_at": "2026-12-24T03:10:52.062337Z",
+      "last_seen_at": "2026-12-24T03:10:52.062337Z",
+      "ai_is_related": false,
+      "ai_score": 0.15,
+      "ai_label": "not_ai",
+      "ai_relevance_reason": "missing_meaningful_ai_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "source_tier": "advanced",
+      "source_tier_label": "高级源",
+      "source_tier_rank": 4,
+      "personal_interest_match": true,
+      "personal_interest_categories": [
+        "server_industry"
+      ],
+      "personal_interest_signals": [
+        "datacenter"
+      ],
+      "personal_interest_excluded_topics": [],
+      "personal_interest_reason": "matched_interest",
+      "title_original": "China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs. When we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers across 22 projects.…",
+      "title_en": "China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs. When we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers across 22 projects.…",
+      "title_zh": "中国在高峰期将 3,000-4,000 名员工安置在一座 100-120 MW 的数据中心大楼中，是美国站点运行量的 3-5 倍。我们在内蒙古考察时，一个高新区有近3万名施工人员，22个项目……",
+      "title_bilingual": "中国在高峰期将 3,000-4,000 名员工安置在一座 100-120 MW 的数据中心大楼中，是美国站点运行量的 3-5 倍。我们在内蒙古考察时，一个高新区有近3万名施工人员，22个项目…… / China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs. When we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers across 22 projects.…"
     }
   ],
   "all_mode_data_url": "data/latest-24h-all.json",
