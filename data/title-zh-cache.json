@@ -31917,5 +31917,17 @@
   "Wavlink WL-UTD62M 15-port Thunderbolt 5 dock review: Delivering an internal M.2 SSD slot and support for up to four 4K monitors": "Wavlink WL-UTD62M 15 端口 Thunderbolt 5 坞站评测：提供内部 M.2 SSD 插槽并支持最多四个 4K 显示器",
   "summary_zh|An enthusiast wanted more FPS without cranking up the power on their ROG Xbox Ally X, so they let the underutilized NPU handle frame generation.": "一位发烧友希望在不提高 ROG Xbox Ally X 功率的情况下获得更高的 FPS，因此他们让未充分利用的 NPU 处理帧生成。",
   "summary_zh|LastKV cuts a test model’s KV cache from 36 GiB to 3.75 GiB at 128K tokens by having its layers share one copy.": "LastKV 通过让各层共享一个副本，以 128K 令牌将测试模型的 KV 缓存从 36 GiB 削减至 3.75 GiB。",
-  "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings": "AI 研究人员声称“彻底解决”了 KV 缓存问题，节省了 10 倍"
+  "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings": "AI 研究人员声称“彻底解决”了 KV 缓存问题，节省了 10 倍",
+  "summary_zh|A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, but the cloaked tracker has contributed to scrutiny over Anthropic's hidden telemetry and approach to user privacy.": "一名研究人员发现，Claude Desktop 通过隐蔽的 anthropic.com 子域与第三方防欺诈公司 Sift 共享聊天标题、帐户 ID 和设备指纹。 Anthropic 的前端在最近的更新中悄悄阻止了标题共享，但隐形追踪器有助于对 Anthropic 隐藏的遥测和用户隐私方法的审查。",
+  "summary_zh|Nouveau Linux graphics driver bumps performance to 60% of Nvidia's 620.73 binaries — year-on-year 10% speed bump is welcome news for open-source gamers.": "Nouveau Linux 图形驱动程序将性能提升至 Nvidia 620.73 二进制文件的 60%，同比提升 10%，这对开源游戏玩家来说是个好消息。",
+  "summary_zh|A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.": "一位 GeForce GTX 1650 用户使用免费的 nv-uefi-unlocker 工具在其卡上回收的 Nvidia TU106 GPU 上启用了 2,304 个 CUDA 核心和休眠 Tensor 核心，与使用同一芯片的 RTX 2070 的核心数量相匹配。",
+  "summary_zh|How far would smugglers go now that the U.S. Congress passed a much tighter export control law?": "既然美国国会通过了更加严格的出口管制法，走私者会走多远？",
+  "summary_zh|Hong Kong customers seize more smuggled silver than ever, but final customers for this metail are unclear.": "香港客户查获的走私白银比以往任何时候都多，但这种金属的最终客户尚不清楚。",
+  "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal": "香港查获的白银走私量激增 7 倍——半导体和电子行业推动贵金属需求",
+  "summary_zh|A software engineer used AI tools to patch a Baseus USB-C hub’s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.": "一位软件工程师使用 AI 工具修补了 Baseus USB-C 集线器的固件，使其可以用作具有 4K HDR 的 Nintendo Switch 2 底座。",
+  "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon": "软件工程师使用 GPT-6.3 Astra 和 Gemini Neon 破解 Nintendo Switch 2 底座检查",
+  "summary_zh|A Tom's Hardware reader recently sent off his Crucial MX500 SATA SSD for a warranty replacement. But after the company extended him a generous replacement offer with a newer drive, he had to embark on a monthslong adventure to actually receive a replacement.": "Tom's Hardware 的一位读者最近将他的 Crucial MX500 SATA SSD 寄出以进行保修更换。但在公司向他提供了更新驱动器的慷慨更换报价后，他不得不开始长达数月的冒险才能真正获得更换。",
+  "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794": "美光将已有八年历史的 2TB SATA SSD 更换为价值 794 美元的 4TB PCIe 5.0 Crucial T710",
+  "Early Moore Threads S180 RT performance falls short of its paper potential": "早期 Moore Threads S180 RT 性能未达到其论文潜力",
+  "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X": "手持设备爱好者利用 NPU 在 ROG Xbox Ally X 上生成帧"
 }
