@@ -31985,5 +31985,15 @@
   "summary_zh|The draft AI law covers 81 articles and is meant to be China's overarching legal framework on the technology.": "人工智能法草案涵盖 81 条，旨在成为中国该技术的总体法律框架。",
   "summary_zh|Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory red-tape. Is it worth investing in a local AI setup?": "Anthropic 正在进行的隐私风暴引发了一个与监管繁文缛节有关的重要问题。是否值得投资本地人工智能设置？",
   "Anthropic's ongoing privacy firestorm tests the case for locally run AI": "Anthropic 正在进行的隐私风暴测试了本地运行的人工智能的情况",
-  "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer": "Modder 通过将游戏 PC 和炸鸡放入 7.5 升空气炸锅中来构建现实生活中的肯德基控制台"
+  "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer": "Modder 通过将游戏 PC 和炸鸡放入 7.5 升空气炸锅中来构建现实生活中的肯德基控制台",
+  "summary_zh|Modders ran Grand Theft Auto III, Vice City, and San Andreas on a Snapmaker U1 3D printer using its Arm Mali-G52 GPU and FluidU1 firmware.": "Modders 在 Snapmaker U1 3D 打印机上使用 Arm Mali-G52 GPU 和 FluidU1 固件运行了《侠盗猎车手 III》、《罪恶都市》和《圣安地列斯》。",
+  "summary_zh|FrostWire’s BitTorrent client for AI agents searches The Pirate Bay and YTS by default and leaves rights checks to the user.": "FrostWire 的 AI 代理 BitTorrent 客户端默认搜索海盗湾和 YTS，并将权限检查留给用户。",
+  "summary_zh|Data center companies are trying a different tactic to get their projects and sites back on track.": "数据中心公司正在尝试不同的策略，以使他们的项目和站点重回正轨。",
+  "summary_zh|Intel just patented a closed feedback loop to eliminate laptop coil whine, and the solution works exactly like ANC headphones. Mics pick up on the audible buzz and adjust the power supplied to drop the noise back below audible range without significantly denting power efficiency or performance.": "英特尔刚刚获得了闭合反馈环的专利，以消除笔记本电脑线圈的噪音，该解决方案的工作原理与 ANC 耳机完全相同。麦克风接收到可听见的嗡嗡声并调整所提供的电源，将噪声降至可听范围以下，而不会显着降低电源效率或性能。",
+  "Intel patents new way to reduce coil whine in laptops, and it works like ANC in headphones": "英特尔获得减少笔记本电脑线圈啸叫的新方法专利，其工作原理类似于耳机中的 ANC",
+  "summary_zh|PewDiePie has released Ajax, a free ‘uncensored’ AI model for home PCs that he trained at home from Alibaba’s Qwen3.5-9B.": "PewDiePie 发布了 Ajax，这是一个免费的“未经审查”的家用 PC 人工智能模型，他在家中通过阿里巴巴的 Qwen3.5-9B 进行了训练。",
+  "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC": "PewDiePie 发布了他在家训练的“未经审查”的 AI 模型，可在您自己的 PC 上免费运行",
+  "summary_zh|Linux kernel dev cleans up bit-rot in Motorola 68000 CPU support so his Sun 3 workstation lives again — many 1980s machines gets a new lease on life thanks to Claude's AI assistance": "Linux 内核开发人员清理了 Motorola 68000 CPU 支持中的位腐烂问题，使他的 Sun 3 工作站重新焕发活力 — 由于 Claude 的 AI 帮助，许多 1980 年代的机器获得了新的生命",
+  "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT": "AMD 的下一代 RDNA 5 GPU 的计算单元数量是旗舰产品 RX 9070 XT 的 3 倍",
+  "China releases full AI law draft, enables retaliation against foreign restrictions": "中国发布完整的人工智能法草案，可对外国限制进行报复"
 }
